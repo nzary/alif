@@ -7,7 +7,7 @@ summary: "A planned journal article introducing ALiF as a framework to the educa
 status: planned
 status_label: "Planned"
 audience: "Researchers and educators"
-updated: "October 2026"
+updated: "November 2026"
 parent: {title: "Research pipeline", url: "/research/"}
 related:
   - {title: "The ALiF Standard", url: "/standard/"}
@@ -17,7 +17,7 @@ related:
 
 ## What it is intended to be
 
-The Framework Introduction Paper is planned as a peer-reviewed article that presents ALiF as a whole: its five components (TEC, EVA, PRA, ETH, DAT), sixteen sub-competencies, three progression levels and role-specific adaptation across learners, educators, researchers, clinicians and administrators. The target journal is Computers & Education.
+The Framework Introduction Paper is planned as a peer-reviewed article that presents ALiF as a whole: its five components (TEC, EVA, PRA, ETH, DAT), sixteen sub-competencies, three progression levels and role-specific adaptation across learners, educators, researchers, clinicians and administrators. The target journal is JMIR Medical Education.
 
 ## How it differs from other ALiF papers
 

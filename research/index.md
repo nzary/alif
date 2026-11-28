@@ -33,7 +33,7 @@ ALiF is in use while its validation continues. Rather than wait for all the evid
 
 ## Planned
 
-- [Framework Introduction Paper]({{ '/research/framework-introduction-paper/' | relative_url }}): a journal article introducing ALiF as a framework, targeting Computers & Education.
+- [Framework Introduction Paper]({{ '/research/framework-introduction-paper/' | relative_url }}): a journal article introducing ALiF as a framework, targeting JMIR Medical Education.
 - [SAQ validation, Phase 2]({{ '/research/saq-validation/' | relative_url }}): confirmatory factor analysis (at least 300 respondents), measurement invariance and criterion validity linking questionnaire scores to AI tool use.
 - [HC-HE Concordance Framework]({{ '/research/hc-he-concordance/' | relative_url }}): mapping ALiF components to the accreditation frameworks NCAAA, CAA and WFME.
 
