@@ -7,7 +7,7 @@ summary: "The papers and validation studies that build the evidence base for ALi
 status: active
 status_label: "Active"
 audience: "Researchers, reviewers, adopters who want to know how strong the evidence is"
-updated: "October 2026"
+updated: "December 2026"
 related:
   - {title: "The ALiF Standard", url: "/standard/"}
   - {title: "Development Protocol", url: "/companions/development-protocol/"}
@@ -23,9 +23,9 @@ ALiF is in use while its validation continues. Rather than wait for all the evid
 
 - [ALiF Protocol Paper]({{ '/research/alif-protocol-paper/' | relative_url }}): the method for developing and first validating the ALiF self-assessment questionnaire, published on Preprints.org in November 2024.
 
-## Under review
+## In preparation
 
-- [Organizational Learning Debt conceptual article]({{ '/research/old-concept-paper/' | relative_url }}): the theory of why organizations fall behind the AI they deploy, submitted to PLOS ONE.
+- [Organizational Learning Debt conceptual article]({{ '/research/old-concept-paper/' | relative_url }}): the theory of why organizations fall behind the AI they deploy, in preparation (not submitted).
 
 ## Active
 

@@ -4,11 +4,11 @@ title: "Organizational Learning Debt (OLD)"
 layer_label: "Cross-cutting theory"
 layer_key: gov
 summary: "A theory of why organizations build up a compounding gap between the AI they deploy and their capacity to learn to use it well."
-status: review
-status_label: "Concept paper under peer review"
-version: "Conceptual article under review at PLOS ONE"
+status: prep
+status_label: "Concept paper in preparation (not submitted)"
+version: "Conceptual article in preparation (not submitted)"
 audience: "Senior leaders, AI governance and learning leads, researchers"
-updated: "October 2026"
+updated: "December 2026"
 v2_note: "ALiF 2.0 settles one name and definition for the fourth dimension, 'governance and pipeline', replacing the several names used across earlier documents."
 related:
   - {title: "OLD concept paper", url: "/research/old-concept-paper/"}
@@ -53,4 +53,4 @@ ALiF suggests that adopting organizations track indirect markers of debt as part
 
 ## Status
 
-The concept paper is under peer review. The four dimensions reflect the submitted framework. If review changes the structure, informative references in ALiF and the OLD instruments will be updated through version control. The recommendation to assess learning debt does not depend on the exact structure.
+The concept paper is in preparation and has not been submitted. The four dimensions reflect the current draft. If the structure changes, informative references in ALiF and the OLD instruments will be updated through version control. The recommendation to assess learning debt does not depend on the exact structure.

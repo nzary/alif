@@ -49,4 +49,4 @@ The audit requires institutional governance approval and informed consent from e
 
 ## Status
 
-Version 1.0 is a draft for development, built in parallel with the OLD-MA for paired use. If the debt dimensions change after peer review of the concept paper, the audit domains will change in the same version cycle. A module within the audit focused on pipeline debt and learning conditions is planned. The protocol, checklists and interview guides are not published on this site.
+Version 1.0 is a draft for development, built in parallel with the OLD-MA for paired use. If the debt dimensions change as the concept paper develops, the audit domains will change in the same version cycle. A module within the audit focused on pipeline debt and learning conditions is planned. The protocol, checklists and interview guides are not published on this site.
