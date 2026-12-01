@@ -20,9 +20,9 @@ The publication plan is intended to bring together, in one place, how ALiF work 
 
 ## What is already in place
 
-- **The research pipeline.** The current status of each paper and validation study is tracked on the [research pipeline]({{ '/research/' | relative_url }}) page: one published preprint, one article under review, one active validation phase and several planned items.
+- **The research pipeline.** The current status of each paper and validation study is tracked on the [research pipeline]({{ '/research/' | relative_url }}) page: one published preprint, one article in preparation, one active validation phase and several planned items.
 - **Dissemination in the Development Protocol.** The [Development Protocol]({{ '/companions/development-protocol/' | relative_url }}) plans an internal technical report, a conference presentation, a methods paper in a peer-reviewed journal, and open release of assessment materials and technical documentation, subject to intellectual property considerations.
-- **A citation rule.** ALiF documents do not cite a manuscript as published while it is still under review.
+- **A citation rule.** ALiF documents do not cite a manuscript as published until it is.
 - **Licensing.** The Standard and its companion documents are released under Creative Commons Attribution-ShareAlike 4.0.
 - **Protecting validation.** Item wording and scoring details for ALiF instruments are not published while validation is under way.
 

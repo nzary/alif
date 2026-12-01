@@ -4,11 +4,11 @@ title: "Organizational Learning Debt conceptual article"
 layer_label: "Research pipeline"
 layer_key: l1
 summary: "The article that sets out organizational learning debt, the theory behind ALiF's organization-level instruments."
-status: review
-status_label: "Under review (PLOS ONE)"
-version: "v1, submitted"
+status: prep
+status_label: "In preparation (not submitted)"
+version: "v1, in preparation"
 audience: "Researchers, organizational leaders, instrument developers"
-updated: "October 2026"
+updated: "December 2026"
 parent: {title: "Research pipeline", url: "/research/"}
 v2_note: "ALiF 2.0 names the fourth dimension of organizational learning debt 'governance and pipeline'."
 related:
@@ -32,8 +32,8 @@ The dimensions interact. A shortfall in capability produces poor feedback, which
 
 ## Status
 
-The article has been submitted to PLOS ONE and is under peer review. ALiF documents do not cite it as published until it is. If peer review changes the dimensional structure, the related materials will be updated.
+The article is in preparation and has not been submitted. ALiF documents do not cite it as published. If the dimensional structure changes, the related materials will be updated.
 
 ## Why it matters for the ecosystem
 
-Two organization-level instruments depend on it: the [OLD Maturity Assessment]({{ '/instruments/old-maturity-assessment/' | relative_url }}) and the [OLD Infrastructure and Culture Audit]({{ '/instruments/old-infrastructure-culture-audit/' | relative_url }}). Their final design is tied to the outcome of review. The Standard Roadmap also asks whether the four dimensions hold as distinct constructs and whether learning debt predicts outcomes such as safety incidents and speed of adaptation.
+Two organization-level instruments depend on it: the [OLD Maturity Assessment]({{ '/instruments/old-maturity-assessment/' | relative_url }}) and the [OLD Infrastructure and Culture Audit]({{ '/instruments/old-infrastructure-culture-audit/' | relative_url }}). Their final design may change if the dimensional structure changes. The Standard Roadmap also asks whether the four dimensions hold as distinct constructs and whether learning debt predicts outcomes such as safety incidents and speed of adaptation.
