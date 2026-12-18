@@ -1,0 +1,90 @@
+.rd{color:var(--ink);overflow-wrap:anywhere}
+.rd :is(h2,h3,.subcomp){scroll-margin-top:7rem}
+.rd a{text-decoration-thickness:1px;text-underline-offset:.22em}
+.rd a:hover{text-decoration:underline;color:var(--accent)}
+.rd a:focus-visible,.rd .table-wrap:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.rd-head{background:var(--tint);border-bottom:1px solid var(--line)}
+.rd-trail{display:flex;gap:.3rem .8rem;align-items:baseline;flex-wrap:wrap;padding:1.4rem 0;border-bottom:1px solid var(--line);font:500 .82rem/1.5 var(--sans);color:var(--muted)}
+.rd-trail a{color:var(--accent)}
+.rd-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(15rem,27%);align-items:center;gap:7%;padding:clamp(2.3rem,5vw,5.5rem) 0}
+.rd-intro .eyebrow{line-height:1.6}
+.rd-intro h1{margin:1.15rem 0 1.25rem;font:400 clamp(2.7rem,5.6vw,5.7rem)/1.02 var(--serif);letter-spacing:-.045em;text-wrap:balance;hyphens:auto}
+.rd-intro p{max-width:57ch;margin:0;font:400 clamp(1.05rem,1.4vw,1.32rem)/1.58 var(--sans);color:var(--muted);text-wrap:pretty}
+.rd-facts{margin:0;display:grid;gap:1.05rem;border-left:1px solid var(--line);padding-left:clamp(1.5rem,3vw,3rem);font:400 .89rem/1.5 var(--sans)}
+.rd-facts dt{color:var(--muted);font:500 .7rem/1.45 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.rd-facts dd{margin:.22rem 0 0}
+.rd-facts div:first-child dd{color:var(--accent);font-weight:500}
+.rd-grid{display:grid;grid-template-columns:minmax(0,23%) minmax(0,49rem);gap:8%;align-items:start;padding:clamp(3rem,6vw,6rem) 0}
+.rd-contents{position:sticky;top:6rem;max-height:calc(100vh - 8rem);overflow-y:auto;scrollbar-width:thin;padding:4px}
+.rd-contents ol{list-style:none;margin:1.2rem 0 0;padding:0;font:400 .91rem/1.45 var(--sans)}
+.rd-contents li{border-top:1px solid var(--line)}
+.rd-contents a{display:block;padding:.68rem 0;color:var(--muted)}
+.rd-contents a:focus-visible,.rd-related li a:focus-visible{outline-offset:-1px}
+.rd-body{min-width:0;font:400 clamp(1rem,1.3vw,1.1rem)/1.78 var(--sans)}
+.rd-body h2,.rd-body h3{margin:1.4em 0 .5em;font:400 clamp(2.05rem,3.05vw,3rem)/1.12 var(--serif);letter-spacing:-.033em;text-wrap:balance}
+.rd-body h3{font-size:clamp(1.62rem,2.15vw,2rem)}
+.rd-body p{margin:.8em 0 1.25em}
+.rd-body :is(ul,ol){margin:.75rem 0 1.5rem;padding-left:1.35em}
+.rd-body li{padding-left:.3rem;margin:.45rem 0}
+.rd-body li::marker{color:var(--accent)}
+.rd-body a{color:var(--accent);text-decoration:underline}
+.rd-body a:hover{text-decoration-thickness:2px}
+.rd-body>:first-child,.rd-body .subcomp h3,.rd-body .rd-related h2{margin-top:0}
+.rd-body :is(.note,.change,.rd-note,blockquote){margin:1.6rem 0;padding:1.2rem 1.45rem;border-left:3px solid var(--accent);background:var(--tint);font-size:.94em;line-height:1.62}
+.rd-body>.rd-note:first-child{margin-top:0}
+.rd-note strong{display:block;color:var(--accent);font-weight:500}
+.rd-note p{margin:.5rem 0 .7rem}
+.rd-note p:last-child{margin-bottom:0}
+.rd-body .subcomp{margin-top:2rem;padding-top:2rem;border-top:1px solid var(--line)}
+.rd-body :is(.subcomp,h2,h3):target{border-color:var(--accent);text-decoration-color:var(--accent)}
+.rd-body :is(h2,h3):target,.rd-body .subcomp:target h3{color:var(--accent)}
+.rd-explore{display:inline-block;font-size:.9rem}
+.rd .table-wrap{margin:1.5rem 0 1rem;max-width:100%;overflow-x:auto;border:1px solid var(--line)}
+.rd table{border-spacing:0;border-collapse:collapse;width:100%;min-width:39rem;font-size:.91rem;line-height:1.6;overflow-wrap:normal}
+.rd table :is(th,td){padding:1rem;text-align:left;vertical-align:top}
+.rd table th{background:var(--tint);font-weight:500;color:var(--accent)}
+.rd tr+tr,.rd tbody{border-top:1px solid var(--line)}
+.rd tr>*+*{border-left:1px solid var(--line)}
+.rd .subcomp table{table-layout:fixed}
+.rd .rd-level{display:none}
+.rd-body .card-grid,.rd-body .rd-related ul{list-style:none;padding:0;border-bottom:1px solid var(--line)}
+.rd-body :is(.card-grid,.rd-related) li{margin:0;padding:0;border-top:1px solid var(--line)}
+.rd-body :is(.card-grid,.rd-related) li a{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.95rem 0;text-decoration:none;font-weight:500}
+.rd-body :is(.card-grid,.rd-related) li a::after{content:'→';flex:none}
+.rd-body :is(.card-grid,.rd-related) li a:hover{text-decoration:underline;text-decoration-thickness:1px}
+.rd-body .card-grid span{display:block;font-size:.93em;color:var(--muted);padding-bottom:1.15rem;margin-top:-.55rem}
+.rd-related{margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid var(--line)}
+.rd-related>a{font-size:.91rem}
+@media(max-width:58rem){
+  .rd-grid,.rd-intro{grid-template-columns:minmax(0,1fr);gap:2rem}
+  .rd-facts{grid-template-columns:1fr 1fr;border-left:0;border-top:1px solid var(--line);padding:1.35rem 0 0}
+  .rd-grid{padding-top:2.15rem}
+  .rd-contents{position:static;max-height:none;overflow:visible;padding:0}
+  .rd-contents ol{display:grid;grid-template-columns:1fr 1fr;column-gap:1.25rem;margin-top:.85rem}
+}
+@media(max-width:47rem){
+  .rd .subcomp table,.rd .subcomp :is(tbody,tr,td){display:block;min-width:0}
+  .rd .subcomp thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden;white-space:nowrap}
+  .rd .subcomp tbody{border:0}
+  .rd .subcomp td+td{border-left:0;border-top:1px solid var(--line)}
+  .rd .rd-level{display:block;margin-bottom:.4rem;font-weight:500;color:var(--accent)}
+  .rd .rd-level::before{content:attr(data-level)}
+}
+@media(max-width:32rem){
+  .rd-trail{padding:1rem 0;gap:.35rem .6rem}
+  .rd-intro h1{font-size:clamp(2.15rem,10vw,3.2rem)}
+  .rd-facts{grid-template-columns:1fr;font-size:.83rem;gap:.7rem}
+  .rd-facts>div{display:grid;grid-template-columns:5.25rem 1fr;gap:.6rem;align-items:baseline}
+  .rd-facts dd{margin:0}
+  .rd-contents ol{grid-template-columns:1fr}
+  .rd-contents a{padding:.52rem 0}
+  .rd-body :is(.note,.change,.rd-note,blockquote){padding:1rem}
+}
+@media print{
+  .rd .rd-contents,.rd .rd-trail,.rd .rd-related,.rd .rd-explore{display:none}
+  .rd .rd-grid,.rd .rd-intro{display:block;padding:1rem 0}
+  .rd .rd-facts{margin:1rem 0}
+  .rd .table-wrap{overflow:visible;break-inside:avoid}
+  .rd table{min-width:0}
+  .rd :is(h2,h3){break-after:avoid}
+}
