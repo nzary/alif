@@ -13,7 +13,6 @@ ALiF Standard v2.0 is the stable edition at [Zary Lab](https://alifstandard.zary
   - `companions/`: Implementation Pathway Model, Institutional Adoption Guide
   - `governance/`: Versioning and Review Policy
   - `instruments/`: ALiF self-assessment questionnaire
-  - `consultation/`: ALiF 2.0 public consultation
 
 ## Editing a page
 

@@ -24,8 +24,7 @@ const sections = [
     ['What changed in 2.0', [
       ['standard/v2','core','Stable · Six broader definitions and four new conformance requirements'],
       ['standard/data-literacy-first','core','DAT.1 and DAT.2 before or alongside evaluation and ethics'],
-      ['standard/learning-conditions-statement','core','Practice, supervision, learning time and voice'],
-      ['consultation','companion','Consultation schedule · 2 November 2026 to 1 January 2027']
+      ['standard/learning-conditions-statement','core','Practice, supervision, learning time and voice']
     ]],
     ['Implementation', [
       ['companions/implementation-pathway-model','active','v1.0'],

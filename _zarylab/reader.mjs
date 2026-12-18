@@ -7,8 +7,7 @@ const divider = '<span aria-hidden="true">/</span>'
 // Keep links to renamed sections from both Jekyll and the earlier Zary Lab edition.
 const previousAnchors = {
   '/standard/conformance/': ['additional-requirements-in-alif-2-0', 'proposed-for-alif-2-0', 'proposed-for-alif-20'],
-  '/standard/data-literacy-first/': ['the-requirement', 'the-proposed-requirement'],
-  '/consultation/': ['consultation-materials', 'is-it-safe-to-respond', 'how-to-respond']
+  '/standard/data-literacy-first/': ['the-requirement', 'the-proposed-requirement']
 }
 
 function editionNote(doc) {
@@ -51,7 +50,7 @@ export function detail(doc) {
   const {body, outline} = formatBody(doc)
   const facts = [
     ['Status',doc.status_label],
-    [doc.path === '/consultation/' ? 'Dates' : 'Version',doc.version],
+    ['Version',doc.version],
     ['Audience',doc.audience],
     ['Source updated',doc.updated]
   ].filter(([,value])=>value).map(([term,value])=>`<div><dt>${term}</dt><dd>${esc(value)}</dd></div>`).join('')

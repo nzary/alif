@@ -13,11 +13,11 @@ npm test
 python3 -m http.server 4294 --bind 127.0.0.1 --directory dist
 ```
 
-Check the home page, the role pathways, the map and [a shared skill](http://127.0.0.1:4294/?skill=dat-4&level=3#competencies) at both desktop and phone widths. The map uses the original section fragments. Pages remain readable without JavaScript. Self-assessment is a separate site. Do not enable downloads or release instrument items without a confirmed licence. The consultation page gives the published dates and has no submission form.
+Check the home page, the role pathways, the map and [a shared skill](http://127.0.0.1:4294/?skill=dat-4&level=3#competencies) at both desktop and phone widths. The map uses the original section fragments. Pages remain readable without JavaScript. Self-assessment is a separate site. Do not enable downloads or release instrument items without a confirmed licence.
 
 ## Release
 
-The Cloudflare Pages direct upload project is `alifstandard-zarylab`. Deploy only the contents of `dist/` at the root of the ZIP, including `_headers`. Verify title, styles, deep links, the sitemap and HTTPS on the custom domain after deployment. The repository uses an underscore directory to exclude build inputs from the legacy Jekyll site. The locally hosted Newsreader and Inter fonts are distributed under the accompanying OFL files.
+The Cloudflare Pages direct upload project is `alifstandard-zarylab`. Deploy only the contents of `dist/` at the root of the ZIP, including `_headers` and the generated `_redirects` for retired pages. Verify title, styles, deep links, the sitemap and HTTPS on the custom domain after deployment. The repository uses an underscore directory to exclude build inputs from the legacy Jekyll site. The locally hosted Newsreader and Inter fonts are distributed under the accompanying OFL files.
 
 ## Temporary redirects
 

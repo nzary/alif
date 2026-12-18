@@ -14,7 +14,6 @@ related:
   - {title: "Conformance requirements", url: "/standard/conformance/"}
   - {title: "Implementation Pathway Model", url: "/companions/implementation-pathway-model/"}
   - {title: "Institutional Adoption Guide", url: "/companions/institutional-adoption-guide/"}
-  - {title: "Public consultation", url: "/consultation/"}
 ---
 
 ## Why ALiF asks this of organizations

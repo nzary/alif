@@ -11,9 +11,6 @@ plugins:
   - jekyll-seo-tag
 # Downloads are hidden until documents are released under a named licence.
 downloads_enabled: false
-consultation:
-  opens: "2 November 2026"
-  closes: "1 January 2027"
 exclude:
   - README.md
   - Gemfile

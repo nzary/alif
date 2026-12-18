@@ -12,7 +12,7 @@ process.chdir(dirname(fileURLToPath(import.meta.url)))
 const md=new MarkdownIt({html:true})
 const src=resolve('..'), out=resolve('dist')
 const root='https://alifstandard.zarylab.net'
-const sections=['standard','adoption','companions','consultation','governance','instruments','programs','research','theory']
+const sections=['standard','adoption','companions','governance','instruments','programs','research','theory']
 const pages=[]
 function collect(dir){
  for(const file of readdirSync(join(src,dir),{withFileTypes:true}).sort((a,b)=>a.name.localeCompare(b.name))){
@@ -37,7 +37,7 @@ function collect(dir){
  }
 }
 sections.forEach(collect)
-if(pages.length!==51)throw Error('Check source inventory '+pages.length)
+if(pages.length!==50)throw Error('Check source inventory '+pages.length)
 const comps=['tec','eva','pra','eth','dat'].map(code=>{
  const doc=pages.find(p=>p.path==='/standard/components/'+code+'/')
  const $=load(doc.body,{},false)
@@ -56,6 +56,10 @@ put('index.html',layout(main,home(comps,renderMap(pages)),root))
 put('404.html',layout({path:'/404.html',title:'Page not found',summary:'Return to the ALiF Standard.'},'<section class="wrap miss"><h1>Page not found</h1><a class="line-link" href="/#layers">Browse the ecosystem map →</a></section>',root))
 put('robots.txt','User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n')
 put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[main,...pages].map(p=>'<url><loc>'+esc(root+p.path)+'</loc></url>').join('\n')+'</urlset>')
+put('_redirects',`/consultation /standard/v2/ 302
+/consultation/ /standard/v2/ 302
+/consultation/index.html /standard/v2/ 302
+`)
 put('_headers',`/*
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff

@@ -57,7 +57,7 @@ for (const path of assets) {
   for (const [,url] of read('dist' + path).matchAll(/url\(\s*['"]?([^'")\s]+)['"]?\s*\)/g)) if (!url.startsWith('data:')) verifyURL(path, url)
 }
 assert.equal(errors.length, 0, errors.join('\n'))
-assert.equal(documents.size, 53)
+assert.equal(documents.size, 52)
 assert.ok(documents.has('/404.html'))
 const published = [...documents.keys()].filter(p => p !== '/404.html')
 const xml = load(read('dist/sitemap.xml'), { xml: true })
@@ -75,15 +75,19 @@ assert.match(home('.hero .eyebrow').text(), /v2\.0/)
 assert.match(home('.release').text(), /Current edition\s+v2\.0 · Stable/)
 assert.equal(home('.release a').attr('href'), '/standard/v2/')
 assert.equal(documents.get('/standard/v2/').$('main h1').text(), 'ALiF Standard v2.0')
-assert.match(documents.get('/consultation/').$('.rd-facts').text(), /2 November 2026 to 1 January 2027/)
+assert.ok(!documents.has('/consultation/'))
+const redirects = read('dist/_redirects').trim().split('\n')
+for (const oldPath of ['/consultation', '/consultation/', '/consultation/index.html']) {
+  assert.ok(redirects.includes(oldPath + ' /standard/v2/ 302'), 'Missing redirect for ' + oldPath)
+}
 for (const fragment of [
   '/standard/conformance/#proposed-for-alif-2-0', '/standard/conformance/#proposed-for-alif-20',
-  '/standard/data-literacy-first/#the-proposed-requirement',
-  '/consultation/#is-it-safe-to-respond', '/consultation/#how-to-respond'
+  '/standard/data-literacy-first/#the-proposed-requirement'
 ]) verifyURL('/', fragment)
 for (const [route, { $ }] of documents) {
   assert.match($('footer p').text(), /ALiF Standard v2\.0/, route)
   const text = [$('body').text(), $('title').text(), $('meta[name="description"]').attr('content')].join(' ')
+  assert.doesNotMatch(text, /public consultation|consultation schedule|2 November 2026 to 1 January 2027/i, route)
   const stale = text.match(/ALiF (?:Standard )?v?2\.0 (?:is a proposal|\(proposed\)|proposal|draft)|proposed (?:for |in )?ALiF (?:Standard )?v?2\.0|current (?:standard )?(?:remains )?\(?v1\.0r1/i)
   if (stale) errors.push(route + ' contains an obsolete release label: ' + stale[0])
   if (!route.startsWith('/standard/')) continue
@@ -123,4 +127,4 @@ for (const { code, path, skills } of components) {
 assert.equal(errors.length, 0, errors.join('\n'))
 assert.equal(skillIds.size, 16)
 assert.equal(levels, 48)
-console.log('Verified 53 pages including 404, 51 directory entries, 16 skills, 48 source descriptors and ' + checked + ' internal references.')
+console.log('Verified ' + documents.size + ' pages including 404, ' + (published.length - 1) + ' directory entries, 16 skills, 48 source descriptors and ' + checked + ' internal references.')
