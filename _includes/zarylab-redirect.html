@@ -1,0 +1,20 @@
+{% if include.item %}
+  {% capture item_metadata %}{% seo %}{% endcapture %}
+{% endif %}
+{% if jekyll.environment == 'production' and site.url == 'https://ecosystem.alif.nexus' %}
+  {% assign destination = 'https://alifstandard.zarylab.net' %}
+  <script>
+    if (window.location.hostname === 'ecosystem.alif.nexus') {
+      const { pathname, search, hash } = window.location;
+      window.location.replace('{{ destination }}' + pathname + search + hash);
+    }
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url={{ page.url | prepend: destination | escape }}"></noscript>
+  {% if include.item %}
+    {{ item_metadata | replace: site.url, destination }}
+  {% else %}
+    <link rel="canonical" href="{{ page.url | prepend: destination | escape }}">
+  {% endif %}
+{% else %}
+  {{ item_metadata }}
+{% endif %}

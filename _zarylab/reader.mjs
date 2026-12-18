@@ -1,0 +1,94 @@
+import {load} from 'cheerio'
+
+const esc = value => String(value ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const link = item => `<a href="${esc(item.url)}">${esc(item.title)}</a>`
+const divider = '<span aria-hidden="true">/</span>'
+
+function proposal(doc) {
+  if (doc.status === 'proposed') {
+    return `<aside class="rd-note" aria-label="Proposal status">
+      <strong>ALiF 2.0 proposal</strong>
+      <p>These changes are under review. For current requirements, refer to <a href="/standard/">ALiF Standard v1.0r1</a>.</p>
+    </aside>`
+  }
+  if (!doc.v2_note) return ''
+  return `<aside class="rd-note" aria-label="Proposed changes">
+    <strong>Proposed in ALiF 2.0</strong>
+    <p>${esc(doc.v2_note)}</p>
+    <a href="/standard/v2/">Review the proposal →</a>
+  </aside>`
+}
+
+function formatBody(doc) {
+  const $ = load(doc.body, {}, false)
+  const skills = []
+  $('.subcomp').each((_, el) => {
+    const part = $(el)
+    const id = part.attr('id')
+    const title = part.find('h3').first().text()
+    skills.push({id,title})
+    // Preserve table semantics when descriptors stack on a narrow screen.
+    part.find('table').attr('role','table')
+    part.find('thead, tbody').attr('role','rowgroup')
+    part.find('tr').attr('role','row')
+    const levels = part.find('th').attr('role','columnheader')
+    part.find('td').attr('role','cell').each((index, td) => {
+      $(td).prepend($('<span class="rd-level" aria-hidden="true"></span>').attr('data-level',levels.eq(index).text()))
+    })
+    part.append(`<a class="rd-explore" href="/?skill=${encodeURIComponent(id)}&amp;level=1#competencies">Explore ${esc(title.split(' ')[0])} by level →</a>`)
+  })
+  const sections = [...doc.outline, ...skills, {id:'rd-related', title:'Related reading'}]
+  const outline = sections.map(s=>`<li>${link({url:'#'+s.id, title:s.title})}</li>`).join('')
+  return {body: $.html(), outline}
+}
+
+export function detail(doc) {
+  const {body, outline} = formatBody(doc)
+  const facts = [
+    ['Status',doc.status_label],
+    [doc.path === '/consultation/' ? 'Dates' : 'Version',doc.version],
+    ['Audience',doc.audience],
+    ['Source updated',doc.updated]
+  ].filter(([,value])=>value).map(([term,value])=>`<div><dt>${term}</dt><dd>${esc(value)}</dd></div>`).join('')
+  const reflection = doc.path === '/instruments/alif-saq/' ? `
+    <aside class="rd-note" aria-label="Self-assessment tool">
+      <strong>Reflect on your own practice</strong>
+      <p>The separate Zary Lab self-assessment explores perceived ability. It does not certify performance.</p>
+      <a href="https://alifsaq.zarylab.net/">Open the self-assessment ↗</a>
+    </aside>` : ''
+  return `<article class="rd">
+    <header class="rd-head">
+      <div class="wrap">
+        <nav class="rd-trail" aria-label="Breadcrumb">
+          <a href="/#layers">Ecosystem map</a>
+          ${doc.parent ? divider+link(doc.parent) : ''}
+          ${divider}<span aria-current="page">${esc(doc.title)}</span>
+        </nav>
+        <div class="rd-intro">
+          <div>
+            <div class="eyebrow">${esc(doc.layer_label)}</div>
+            <h1>${esc(doc.title)}</h1>
+            <p>${esc(doc.summary)}</p>
+          </div>
+          <dl class="rd-facts">${facts}</dl>
+        </div>
+      </div>
+    </header>
+    <div class="wrap rd-grid">
+      <nav class="rd-contents" aria-label="On this page">
+        <div class="eyebrow">On this page</div>
+        <ol>${outline}</ol>
+      </nav>
+      <div class="rd-body">
+        ${proposal(doc)}
+        ${body}
+        ${reflection}
+        <section class="rd-related" aria-labelledby="rd-related">
+          <h2 id="rd-related">Related reading</h2>
+          <ul>${doc.related.map(item=>`<li>${link(item)}</li>`).join('')}</ul>
+          <a href="/#layers">Return to the ecosystem map ↑</a>
+        </section>
+      </div>
+    </div>
+  </article>`
+}

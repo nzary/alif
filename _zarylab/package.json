@@ -1,0 +1,14 @@
+{
+  "name": "alifstandard-zarylab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node verify.mjs"
+  },
+  "dependencies": {
+    "cheerio": "1.2.0",
+    "markdown-it": "14.2.0",
+    "yaml": "2.8.3"
+  }
+}
