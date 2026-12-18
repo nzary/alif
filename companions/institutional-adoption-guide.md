@@ -20,6 +20,8 @@ related:
 
 The Implementation Pathway Model describes the work of adoption. The Adoption Guide covers the decisions that come before it: whether to enter as conforming or aligned, who governs the work, which people are in scope, what it will cost, and how the commitment is recorded.
 
+Start with the [adoption charter]({{ '/adoption/adoption-charter-template/' | relative_url }}) for a formal commitment. If your team is still exploring what changes, [try a pilot]({{ '/pilot/' | relative_url }}) first.
+
 ## Main decisions
 
 - **Conforming or aligned.** When each entry point makes sense, and why the data literacy threshold cannot be traded away.

@@ -20,7 +20,7 @@ related:
 
 ## The idea
 
-The ALiF Standard defines AI literacy for individuals. Organizational Learning Debt explains what happens at the level of the institution. It is the cumulative deficit between the AI-related competencies, learning infrastructure, culture and governance an organization needs for its AI portfolio and those it has actually developed, caused by repeatedly putting deployment ahead of sustained capability building.
+Organizational Learning Debt is a proposed explanation for how gaps in learning can grow as institutions introduce AI. It is the cumulative deficit between the AI-related competencies, learning infrastructure, culture and governance an organization needs for its AI portfolio and those it has actually developed, caused by repeatedly putting deployment ahead of sustained capability building.
 
 Like technical debt in software, learning debt compounds. A gap left open in one period makes the next one larger and more expensive: staff develop workarounds, errors go unnoticed, and the next system assumes a level of competence that was never reached.
 
@@ -41,11 +41,17 @@ The conceptual article sets out six testable propositions and a 16-item diagnost
 
 **Layer 1 · Standard.** The Standard recommends that organizations assess their learning debt when planning adoption. OLD also informs [Data Literacy First]({{ '/standard/data-literacy-first/' | relative_url }}). ALiF 2.0 requires programs to teach data understanding and management before or alongside the first evaluation or ethics activity.
 
-**Layer 2: Measurement.** OLD generates organizational measurement constructs. The [OLD Maturity Assessment]({{ '/instruments/old-maturity-assessment/' | relative_url }}) measures how much debt exists on each dimension, the [OLD Infrastructure and Culture Audit]({{ '/instruments/old-infrastructure-culture-audit/' | relative_url }}) explains why, and the OLDD offers a short diagnostic.
+**Layer 2: Measurement.** OLD generates organizational measurement constructs. The [OLD Maturity Assessment]({{ '/instruments/old-maturity-assessment/' | relative_url }}) is designed to explore each dimension, the [OLD Infrastructure and Culture Audit]({{ '/instruments/old-infrastructure-culture-audit/' | relative_url }}) examines possible causes, and the OLDD is a proposed short diagnostic. These tools are under development.
 
 **Layer 3: Programs.** Programs can record which debt dimensions they address, so an organization can plan its program portfolio against its debt profile rather than training alone.
 
 **Layer 4: Adoption.** OLD provides a lens for adoption risk. Each dimension maps to a predictable failure pattern: staff kept at awareness level while systems assume applied competence; no feedback loops to catch near misses; learning treated as a one-time event; and governance disconnected from practice while junior development pathways erode.
+
+## Test the idea on one task
+
+Ask a new colleague which task they used to practice before AI took over part of the work. Where does that practice happen now? Can a supervisor point to an example? How can a trainee question the change?
+
+Compare the schedule with what people say they received. If a debrief was missed, agree on a change and repeat the task without AI. Use the [Learning Conditions Statement template]({{ '/adoption/learning-conditions-template/' | relative_url }}) to record what changed. A single trial cannot establish a cause or support a ranking of institutions.
 
 ## Signals to watch
 

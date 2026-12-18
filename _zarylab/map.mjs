@@ -33,7 +33,7 @@ const sections = [
       ['companions/concept-paper','companion','Preprint · v2'],
       ['companions/development-protocol','companion','Preprint · v1'],
       ['companions/standard-content-blocks','companion','Part of the current Standard'],
-      ['companions/arabic-localisation-protocol','planned'],
+      ['companions/arabic-localisation-protocol','planned','Arabic and English practice example available'],
       ['companions/government-mandate-design-guide','planned','Draft · v1.0']
     ]]
   ]],
@@ -64,17 +64,25 @@ const sections = [
       ['programs/sail','active','Leadership · L2–L3'],
       ['programs/prime','planned','Design plan · L3']
     ]],
+    ['Practice', [['programs/practice-cases','companion','Three fictional tasks for supervised practice']]],
     ['Delivery', [['programs/alif-nexus-platform','core','Delivery, assessment and progression']]]
   ]],
   ['layer-4', 'Policy and adoption', 'What can an organization claim?',
     'Each adopter sets its own timetable and states which version of the Standard it uses. A claim of alignment requires a documented plan to reach full conformance within three years.', [
+    ['Institutional toolkit', [
+      ['pilot','companion','Interactive worksheet · Save or print locally'],
+      ['adoption/pilot-guide','companion','From baseline to review'],
+      ['adoption/adoption-charter-template','companion','Document scope and responsibilities'],
+      ['adoption/learning-conditions-template','companion','Blank template and worked example'],
+      ['adoption/evidence-checklist','companion','Prepare for human review']
+    ]],
     ['Documentation', [
-      ['adoption/adoption-charter-template','companion','In the Institutional Adoption Guide'],
       ['adoption/adoption-register','companion','No registered claims of conformance']
     ]],
     ['Wider adoption', [
-      ['adoption/framework-concordance-tables','planned'],
-      ['adoption/government-adoption-playbook','planned'],
+      ['adoption/framework-concordance-tables','companion','Illustrative mappings · Formal tables planned'],
+      ['adoption/exchange','companion','CSV and JSON · 16 skill codes and 48 descriptors'],
+      ['adoption/government-adoption-playbook','planned','Training provider comparison available'],
       ['adoption/governance-advisory-council','planned','Triggered by adoption in at least two jurisdictions']
     ]]
   ]],
@@ -86,7 +94,7 @@ const sections = [
       ['governance/endorsement-tiers','core','Core, Endorsed and Referenced']
     ]],
     ['Registration and publication', [
-      ['governance/instrument-registry-template','companion','v1.2'],
+      ['governance/instrument-registry-template','companion','Choose a measure · Registry fields and example'],
       ['governance/publication-plan','planned']
     ]]
   ]],
@@ -176,6 +184,7 @@ export function renderMap(pages) {
       <details id="changelog-body">
         <summary>Map history${toggle}</summary>
         <ul>
+          <li>The adoption toolkit adds a pilot worksheet, practice cases, templates, an evidence checklist and data files for ALiF 2.0.</li>
           <li>ALiF Standard v2.0 replaces v1.0r1 as the stable edition. Data Literacy First and the Learning Conditions Statement are now core requirements.</li>
           <li>In October 2026, every map entry gained a detail page and the map began using the Standard’s version.</li>
           <li>The maturity assessment and infrastructure audit are drafts, as is the mandate design guide. PRIME remains a design plan. FAIM is in development for ALiF 2.0.</li>

@@ -3,38 +3,48 @@ layout: item
 title: "Arabic Localization Protocol"
 layer_label: "Layer 1 · Companion document · Planned"
 layer_key: l1
-summary: "A planned protocol for producing Arabic versions of the Standard and its instruments that mean the same thing as the English originals."
+summary: "How to try a task in Arabic and English before the planned localization protocol is available."
 status: planned
 status_label: "Planned"
-audience: "Translators, instrument developers, adopters in Arabic-speaking settings"
-updated: "October 2026"
+audience: "Translators, educators, instrument developers and adopters in Arabic-speaking settings"
 parent: {title: "The ALiF Standard", url: "/standard/"}
 related:
+  - {title: "Practice cases for educators", url: "/programs/practice-cases/"}
   - {title: "Architecture Document", url: "/governance/architecture-document/"}
-  - {title: "ALiF self-assessment questionnaire", url: "/instruments/alif-saq/"}
+  - {title: "Instrument Registry Template", url: "/governance/instrument-registry-template/"}
   - {title: "Institutional Adoption Guide", url: "/companions/institutional-adoption-guide/"}
-  - {title: "Government Mandate Design Guide", url: "/companions/government-mandate-design-guide/"}
 ---
 
 ## Why it is needed
 
-For adoption across the Gulf and the wider Middle East and North Africa, Arabic versions of the Standard and its key instruments are essential. Localization is more than translation. It includes adapting competency descriptors to the cultural setting, checking that concepts carry the same meaning in both languages, and sometimes using different examples and assessment contexts.
+A term that sounds natural in one language may change the task in another. For example, translating “requested” as “confirmed” removes the uncertainty a learner needs to recognize in a handover.
+
+## Try a bilingual task
+
+Use this fictional example from the [practice cases]({{ '/programs/practice-cases/' | relative_url }}). The Arabic is illustrative. Ask local speakers to review it before use.
+
+| Part | English | <span lang="ar" dir="rtl">العربية</span> |
+|:---|:---|:---|
+| Source | The team requested an interpreter. Confirmation is pending. | <span lang="ar" dir="rtl">طلب الفريق مترجمًا شفهيًا ولم يتلقَّ تأكيدًا بعد.</span> |
+| AI draft | An interpreter has been booked. | <span lang="ar" dir="rtl">تم تأكيد حجز المترجم الشفهي.</span> |
+| Task | Correct the handover and say who should check the booking. | <span lang="ar" dir="rtl">صحّح نص تسليم المناوبة وحدّد من ينبغي أن يتحقّق من الحجز.</span> |
+
+1. Give each group one language version. Ask participants to explain the task in their own words before attempting it.
+2. Ask a bilingual educator and someone who does the work to compare how both groups interpreted the source. Did both recognize the pending request and assign a follow-up?
+3. Record the wording, local context, differences in interpretation and reason for any revision. Try the revised wording with new readers.
+
+A successful trial helps refine the task. It cannot establish that scores from different language versions are comparable.
 
 ## What the protocol is intended to cover
 
-According to the [Architecture Document]({{ '/governance/architecture-document/' | relative_url }}) and the Standard Roadmap, the protocol will define:
-
-- **The translation process:** forward and backward translation, with reconciliation of differences.
-- **Cultural adaptation review:** how descriptors and examples are reviewed for the local setting.
-- **Cognitive testing:** requirements for testing translated versions with the people who will use them.
-- **Cross-language validation:** the standards a translated instrument must meet to show it measures the same thing as the original.
-
-Other language versions are expected to follow the same framework.
+The planned protocol covers forward and back translation, reconciliation by bilingual reviewers, cultural review of examples, testing how intended users understand the wording and evaluating cross-language measurement equivalence.
 
 ## How it fits the rules on adaptation
 
-Under the ALiF adaptation typology, translation and substitution of culturally relevant examples count as **localization**: permitted without formal review, provided the structure is preserved and the localized version carries its own version number. The protocol is meant to make such versions consistent and comparable, and to set out what evidence is needed before an Arabic instrument can be treated as equivalent. The [instrument registry]({{ '/governance/instrument-registry-template/' | relative_url }}) already asks each instrument to state which languages are available and the validation status of each.
+Translations and local examples that preserve the ALiF structure count as **localization**. Give each adaptation a version and name its source edition. A compatible variant needs a mapping to the Standard and review. A fork that changes the structure cannot carry the ALiF name. See the [Architecture Document]({{ '/governance/architecture-document/' | relative_url }}).
+
+For instruments, record the evidence and limits of each language version separately in the [instrument registry]({{ '/governance/instrument-registry-template/' | relative_url }}). Keep scores separate unless evidence supports comparison for the intended population and use.
 
 ## Status
 
-The protocol is planned and has not yet been published. The Roadmap had targeted the second quarter of 2026, dependent on recruiting a translation team and cultural adaptation expertise; that target has passed. The Roadmap also lists cross-cultural adaptation studies among the later validation work. Details will be published when the protocol is available.
+The formal protocol remains planned. Teams can use the [pilot guide]({{ '/adoption/pilot-guide/' | relative_url }}) to document a local trial and prepare an anonymous account using the [exchange guide]({{ '/adoption/exchange/' | relative_url }}).

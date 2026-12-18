@@ -3,7 +3,7 @@ layout: item
 title: "The ALiF Standard"
 layer_label: "Layer 1 · The ALiF Standard"
 layer_key: l1
-summary: "ALiF Standard v2.0 is the stable edition of the AI Literacy Framework for health care and higher education."
+summary: "ALiF is a global standard for AI literacy. It defines what people should be able to do with AI and how institutions support learning as work changes."
 status: current
 status_label: "Stable"
 version: "ALiF Standard v2.0"
@@ -11,6 +11,7 @@ audience: "Everyone who adopts, teaches, assesses or regulates AI literacy"
 updated: "December 2026"
 v2_note: "ALiF 2.0 keeps the same five components, sixteen sub-competencies and three levels. It broadens six sub-competency definitions and adds conformance requirements, including Data Literacy First and a Learning Conditions Statement."
 related:
+  - {title: "Conformance evidence checklist", url: "/adoption/evidence-checklist/"}
   - {title: "ALiF Standard v2.0", url: "/standard/v2/"}
   - {title: "Components and sub-competencies", url: "/standard/components/"}
   - {title: "Progression levels", url: "/standard/levels/"}
@@ -20,9 +21,11 @@ related:
 
 ## What the Standard defines
 
-The ALiF Standard defines the knowledge, skills and dispositions that enable professionals to understand, evaluate, apply and govern AI tools in their work. It is written for health care and higher education, and it is built to be adapted across professional roles and cultural contexts.
+The AI Literacy Framework (ALiF) connects professional skills with responsibility for the conditions in which people learn. Developed in health care and higher education, the Standard gives teams in different countries a common set of codes for describing a task, comparing evidence and adapting work to local needs.
 
-It sets out:
+A course team, for example, can check whether a tutor catches errors in AI feedback. The institution can then show how it protects time for tutors to practice independently and get feedback from supervisors. [Try this example]({{ '/pilot/' | relative_url }}) or [read the pilot guide]({{ '/adoption/pilot-guide/' | relative_url }}).
+
+The Standard defines five things.
 
 - **five components** of AI literacy: [Technical Understanding]({{ '/standard/components/tec/' | relative_url }}), [Critical Evaluation]({{ '/standard/components/eva/' | relative_url }}), [Practical Application]({{ '/standard/components/pra/' | relative_url }}), [Ethical Considerations]({{ '/standard/components/eth/' | relative_url }}) and [Data Literacy]({{ '/standard/components/dat/' | relative_url }});
 - **sixteen sub-competencies** that make the components specific;
@@ -34,9 +37,11 @@ It sets out:
 
 AI literacy in ALiF is a single construct that takes different forms in different jobs. The structure is the same for everyone. What changes between a clinician, an educator, a researcher, a student and an administrator is how each sub-competency is described, how it is assessed, and which ones matter most.
 
+Use the [framework comparisons]({{ '/adoption/framework-concordance-tables/' | relative_url }}) to identify shared evidence. The [English data files]({{ '/adoption/exchange/' | relative_url }}) carry the codes and descriptors into local systems. Each new setting needs its own review of the language, task and evidence.
+
 ## Principles
 
-The Standard rests on these principles: progressive development across levels; integrated learning across components; practical application, because AI literacy shows in use rather than knowledge alone; an ethical foundation embedded throughout; role adaptation; and continuous development, because tools and contexts keep changing.
+People progress by using several skills together on real tasks. Ethical judgment applies throughout. Teams adapt examples to each role and revisit practice as tools and working conditions change.
 
 ## What the Standard does not cover
 

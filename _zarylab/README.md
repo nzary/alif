@@ -13,7 +13,9 @@ npm test
 python3 -m http.server 4294 --bind 127.0.0.1 --directory dist
 ```
 
-Check the home page, the role pathways, the map and [a shared skill](http://127.0.0.1:4294/?skill=dat-4&level=3#competencies) at both desktop and phone widths. The map uses the original section fragments. Pages remain readable without JavaScript. Self-assessment is a separate site. Do not enable downloads or release instrument items without a confirmed licence.
+Check the home page, the role pathways, the map and [a shared skill](http://127.0.0.1:4294/?skill=dat-4&level=3#competencies) at both desktop and phone widths. The map uses the original section fragments. Pages remain readable without JavaScript. Self-assessment is a separate site. The two downloads on /adoption/exchange/ use the public Standard text under the [published CC BY-SA 4.0 license](https://alifstandard.zarylab.net/governance/architecture-document/#licensing). The build produces both from the same component pages. The level examples retain their v1.0r1 attribution. Keep draft files, private data and instrument items out of dist.
+
+The pilot at /pilot/ reads the same skill descriptions. Exercise blank, example, JSON export and reopen, replacement confirmation and the five-section print layout. Keep the alif-pilot/1 file format compatible with saved records. No pilot content is sent to a server. Worksheet examples, mapping examples and working templates are informative only.
 
 ## Release
 

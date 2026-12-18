@@ -37,6 +37,12 @@ The register provides a way to check whether an organization's claim about ALiF 
 
 It has a governance role too. The number of jurisdictions in the register decides when governance of ALiF moves beyond the core team: when two or more jurisdictions have formally adopted the Standard, a [Governance Advisory Council]({{ '/adoption/governance-advisory-council/' | relative_url }}) must be set up. Requests from two or more adopting organizations or jurisdictions can also trigger a major review of the Standard.
 
+## What a record can establish
+
+A charter documents a commitment. A conformance claim requires evidence of delivery against the [applicable requirements]({{ '/adoption/evidence-checklist/' | relative_url }}). The [endorsement tier]({{ '/governance/endorsement-tiers/' | relative_url }}) of a program or instrument is a separate question. To assess the validity of a measure, check the [supporting studies]({{ '/research/' | relative_url }}), population, language and intended use.
+
+A pilot is a local trial. Its worksheet stays with the team and creates no register entry.
+
 ## Current state
 
 No conformance claim has been registered. Organizations that adopt ALiF record their commitment in an [Adoption Charter]({{ '/adoption/adoption-charter-template/' | relative_url }}); a conformance claim comes later, after the program has delivered and the evidence required by the [conformance requirements]({{ '/standard/conformance/' | relative_url }}) exists.

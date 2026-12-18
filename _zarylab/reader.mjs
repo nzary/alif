@@ -46,6 +46,21 @@ function formatBody(doc) {
   return {body: $.html(), outline}
 }
 
+function resourceActions(doc) {
+ const labels={
+  '/adoption/adoption-charter-template/':'Copy charter',
+  '/adoption/learning-conditions-template/':'Copy blank statement',
+  '/governance/instrument-registry-template/':'Copy registry fields',
+  '/adoption/evidence-checklist/':'Copy checklist'
+ }
+ const label=labels[doc.path]
+ if(!label) return ''
+ return `<div class="rd-actions js" aria-label="Use this resource" role="group">
+   <button type="button" id="copy-resource">${label}</button>
+   <button type="button" id="print-resource">Print page</button>
+   <span role="status"></span>
+ </div><script src="/assets/templates.js" defer></script>`
+}
 export function detail(doc) {
   const {body, outline} = formatBody(doc)
   const facts = [
@@ -84,6 +99,7 @@ export function detail(doc) {
         <ol>${outline}</ol>
       </nav>
       <div class="rd-body">
+        ${resourceActions(doc)}
         ${editionNote(doc)}
         ${body}
         ${reflection}

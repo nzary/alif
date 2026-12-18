@@ -32,7 +32,8 @@ for (const name of readdirSync('dist', { recursive: true })) {
   if ($('link[rel=canonical]').length !== 1 || $('link[rel=canonical]').attr('href') !== origin + route) errors.push(route + ' wrong canonical URL')
   if (!$('link[rel=stylesheet][href="/assets/style.css"]').length) errors.push(route + ' missing base CSS')
   if (/(?:\{\{|\{%|\b(?:TODO|FIXME|relative_url|MBRU)\b|Dubai Health|Institute of Learning|Mohammed Bin Rashid|alif\.university|ecosystem\.alif\.nexus)/i.test(html) || /\bundefined\b/.test(html)) errors.push(route + ' contains a template fragment, institution or former domain')
-  if ($('[download],form,script:not([src]):not([type="application/json"])').length) errors.push(route + ' check for unreleased downloads, forms or inline scripts')
+  if ($('[download]').length && route!=='/adoption/exchange/') errors.push(route + ' has unexpected downloads')
+  if ($('form,script:not([src]):not([type="application/json"])').length) errors.push(route + ' check for unreleased downloads, forms or inline scripts')
   for (const id of attrs($('[aria-labelledby]'), 'aria-labelledby').concat(attrs($('[aria-controls]'), 'aria-controls'))) {
     for (const part of id.split(/\s+/)) if (!ids.has(part)) errors.push(route + ' refers to missing ID ' + part)
   }
@@ -57,7 +58,7 @@ for (const path of assets) {
   for (const [,url] of read('dist' + path).matchAll(/url\(\s*['"]?([^'")\s]+)['"]?\s*\)/g)) if (!url.startsWith('data:')) verifyURL(path, url)
 }
 assert.equal(errors.length, 0, errors.join('\n'))
-assert.equal(documents.size, 52)
+assert.equal(documents.size, 58)
 assert.ok(documents.has('/404.html'))
 const published = [...documents.keys()].filter(p => p !== '/404.html')
 const xml = load(read('dist/sitemap.xml'), { xml: true })
@@ -70,7 +71,24 @@ assert.equal(home('.atlas-section').length, 7)
 for (const id of ['layers','layer-1','layer-2','layer-3','layer-4','governance','old-theory','pipeline','entry-points','legend-section','changelog-body']) {
   assert.ok(documents.get('/').ids.has(id), 'Missing map section #' + id)
 }
-assert.equal(home('#entry-points details').length, 5)
+assert.equal(home('#entry-points details').length, 7)
+assert.match(home('.hero h1').text(),/A global standard\s*for AI literacy/)
+assert.equal(home('.hero .primary').attr('href'),'/pilot/')
+assert.deepEqual(attrs(home('#adoption .kit a'),'href'), ['pilot-guide','adoption-charter-template','learning-conditions-template','evidence-checklist'].map(p=>'/adoption/'+p+'/'))
+const exchange=documents.get('/adoption/exchange/').$
+const sources=['/data/v2.0/competencies.csv','/data/v2.0/competencies.json']
+assert.deepEqual(attrs(exchange('[download]'),'href'),sources)
+assert.deepEqual([...assets].filter(p=>p.startsWith('/data/')).sort(),sources)
+const recordPage=documents.get('/pilot/').$
+assert.ok(recordPage('script[src="/assets/pilot.js"][defer]').length)
+assert.equal(recordPage('input[type="file"]').attr('accept'),'.json,application/json')
+const pilotData=JSON.parse(recordPage('#pilot-skills').text()).skills
+assert.equal(pilotData.length,16)
+const data=JSON.parse(read('dist'+sources[1]))
+assert.equal(data.length,16)
+const asLine=row=>row.map(v=>'"'+v.replaceAll('"','""')+'"').join(',')
+const expected=[asLine(Object.keys(data[0])),...data.map(r=>asLine(Object.values(r)))]
+assert.equal(read('dist'+sources[0]),'\uFEFF'+expected.join('\r\n')+'\r\n')
 assert.match(home('.hero .eyebrow').text(), /v2\.0/)
 assert.match(home('.release').text(), /Current edition\s+v2\.0 · Stable/)
 assert.equal(home('.release a').attr('href'), '/standard/v2/')
@@ -111,6 +129,17 @@ for (const { code, path, skills } of components) {
   for (const { id, title, definition, levels: descriptions } of skills) {
     assert.match(id, new RegExp('^' + code + '-[0-9]+$'))
     skillIds.add(id)
+    const [key,...words]=title.split(' ')
+    const row=data.find(r=>r.code===key)
+    assert.ok(row,key)
+    assert.deepEqual(pilotData.find(r=>r.code===key),{code:key,title:words.join(' '),levels:descriptions})
+    assert.equal(row.edition,'2.0')
+    assert.equal(row.component_code,code.toUpperCase())
+    assert.equal(row.name,words.join(' '))
+    assert.equal(row.definition,definition)
+    assert.equal(row.source,origin+path+'#'+id)
+    assert.equal(row.license,'https://creativecommons.org/licenses/by-sa/4.0/')
+    assert.deepEqual([row.illustrative_L1_foundation,row.illustrative_L2_intermediate,row.illustrative_L3_advanced],descriptions)
     verifyURL('/', path + '#' + id)
     assert.equal(doc('#' + id + ' .rd-explore').attr('href'), '/?skill=' + id + '&level=1#competencies')
     assert.equal(descriptions.length, 3)

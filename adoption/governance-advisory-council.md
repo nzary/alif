@@ -3,11 +3,10 @@ layout: item
 title: "Governance Advisory Council"
 layer_label: "Layer 4 · Policy and adoption · Planned governance body"
 layer_key: l4
-summary: "A multi-stakeholder council that will advise on the Standard once two or more jurisdictions have formally adopted ALiF."
+summary: "Who makes decisions now, what would trigger an advisory council and how teams can contribute experience from a pilot."
 status: planned
-status_label: "Planned (trigger-based)"
-audience: "Adopting jurisdictions, adopters, the research community"
-updated: "October 2026"
+status_label: "Planned"
+audience: "Adopting jurisdictions, educators, learners, staff and researchers"
 related:
   - {title: "Architecture Document", url: "/governance/architecture-document/"}
   - {title: "Adoption Register", url: "/adoption/adoption-register/"}
@@ -17,33 +16,28 @@ related:
 
 ## Why it exists
 
-ALiF is currently stewarded by a single core research team, which holds decision authority over the Standard, its companion documents, endorsements and the ecosystem architecture. That suits an early stage of development but will not scale as ALiF is adopted in more places. The [Architecture Document]({{ '/governance/architecture-document/' | relative_url }}) therefore sets clear conditions for moving to multi-stakeholder governance.
+The core research team currently makes decisions about the Standard, companion documents, endorsements and ecosystem architecture. The proposed Council would give adopting jurisdictions and independent specialists a formal role in reviewing changes.
 
 ## When it is set up
 
-- **Trigger.** When two or more jurisdictions have formally adopted the ALiF Standard, a Governance Advisory Council must be established within 12 months of the second adoption. Adoptions are counted from the [Adoption Register]({{ '/adoption/adoption-register/' | relative_url }}).
-- **Fallback.** If no second jurisdiction has adopted by February 2027, the core team will set up an informal international advisory board to give guidance and build the governance infrastructure in advance.
+The [Architecture Document]({{ '/governance/architecture-document/' | relative_url }}) calls for a Council within 12 months of a second jurisdiction formally adopting the Standard. The [Adoption Register]({{ '/adoption/adoption-register/' | relative_url }}) records those decisions. Running a local pilot or translating a task does not count as jurisdictional adoption.
+
+The architecture also provides for an informal international advisory board if the second adoption has not occurred by February 2027. That is a separate contingency.
 
 ## Composition
 
-- the core research team;
-- one seat for each adopting jurisdiction;
-- domain experts from health professions education and from higher education;
-- a specialist in assessment and measurement;
-- an external expert in standards development.
+The planned membership includes the core research team, one representative per adopting jurisdiction, experts in health professions education and higher education, an assessment specialist and an external standards expert.
 
 ## Role
 
-The Council is advisory. Decision authority stays with the core team until the Council's terms of reference are formally ratified; those terms may then share or delegate authority.
+The Council would advise on major reviews, participate in approval of major versions and consider changes to the architecture, endorsement tiers and governance model. It would also support an appeals process. The core team retains decision authority unless formally ratified terms of reference change that arrangement.
 
-Once it exists, the Council will:
+## How to contribute now
 
-- give input on the Standard, with formal consultation during major version reviews;
-- help assess whether conditions justify a major review;
-- take part in approving major versions;
-- be consulted on changes to the four-layer architecture, the endorsement tiers or the governance model;
-- support a formal appeals process for disputes about alignment, endorsement or how the Standard evolves.
+Invite learners, staff and supervisors to review a [pilot record]({{ '/pilot/' | relative_url }}). Ask whose work changed, what opportunities for practice were lost or gained and whose perspective is missing. Document disagreements and corrections alongside the results. Use the [exchange guide]({{ '/adoption/exchange/' | relative_url }}) to prepare a short account without personal information.
+
+Where designated, a regional ALiF Hub can help local teams review contributions and document adaptations. Hubs cannot change the Standard or create endorsement tiers. A local example can preserve the same skill and level. A compatible variant requires a mapping back to the Standard and review.
 
 ## Status
 
-Planned. No council has been formed yet, and the fallback date of February 2027 has not yet arrived.
+The Council remains planned. The core research team continues to steward the Standard.

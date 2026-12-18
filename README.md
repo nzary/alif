@@ -20,7 +20,7 @@ Open the page's `.md` file on GitHub, click the pencil icon, edit, and commit to
 
 ## Rules
 
-- Addresses do not contain version numbers, so links keep working across versions.
+- Reader URLs stay stable. Structured data lives under `/data/v2.0/` so platforms can choose an edition.
 - Self-assessment item wording is not published.
-- Downloads stay hidden (`downloads_enabled: false` in `_config.yml`) until documents are released under a named open licence.
-- ALiF is the brand: no institutional names on the site.
+- The legacy document download switch stays off. The Zary Lab site exports only public competency text under the [published license](https://alifstandard.zarylab.net/governance/architecture-document/#licensing). The pilot record is generated locally in the browser.
+- Cite external sources by name when comparing frameworks. Do not imply institutional adoption or endorsement.

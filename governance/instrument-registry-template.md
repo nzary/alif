@@ -3,7 +3,7 @@ layout: item
 title: "Instrument Registry Template"
 layer_label: "Governance infrastructure · Cross-cutting"
 layer_key: gov
-summary: "The standard form every ALiF instrument uses to declare what it measures, how, for whom and how well it has been validated."
+summary: "Record what an instrument measures, who can use it and which interpretations the evidence supports. A fictional entry shows how to state the limits."
 status: current
 status_label: "Current (v1.2)"
 version: "v1.2, February 2026 · v2.0 in development"
@@ -19,31 +19,61 @@ related:
 
 ## What it is for
 
-Every instrument in the ALiF measurement ecosystem, whatever its endorsement tier, must have a registry entry on file with the core team or a designated ALiF Hub. The entry is the instrument's formal identity. The registry is not a quality gate but a transparency mechanism: it lets adopters and researchers see what each instrument claims and how far the evidence goes before they decide to use it.
+Every instrument in the ALiF measurement ecosystem, whatever its endorsement tier, must have a registry entry on file with the core team or a designated ALiF Hub. Before choosing an instrument, compare the population, language and purpose in its record with your setting. Registration alone establishes neither endorsement nor validity.
+
+## Choose a measure
+
+Start with the question you need to answer. These summaries link to the current descriptions and evidence limits.
+
+| Question | Resource | Limits |
+|:---|:---|:---|
+| Where do I feel confident or need practice? | [ALiF Self-Assessment Questionnaire]({{ '/instruments/alif-saq/' | relative_url }}) | Perceived skills. [Validation is under way]({{ '/research/saq-validation/' | relative_url }}). |
+| What might make a team more ready to learn? | [Health professions survey]({{ '/instruments/hp-readiness-survey/' | relative_url }}) or [higher education assessment]({{ '/instruments/he-readiness-assessment/' | relative_url }}) | Referenced self-reports about readiness. Neither establishes performance. |
+| How does work affect opportunities to learn? | [Maturity assessment]({{ '/instruments/old-maturity-assessment/' | relative_url }}) and [infrastructure and culture audit]({{ '/instruments/old-infrastructure-culture-audit/' | relative_url }}) | Both are in development. Use [learning commitments]({{ '/adoption/learning-conditions-template/' | relative_url }}) to document current provision. |
+
+To see someone perform a task, inspect the work and the decisions behind it. The [practice cases]({{ '/programs/practice-cases/' | relative_url }}) illustrate how to give formative feedback. They provide no basis for certification or personnel decisions.
 
 ## What a registry entry records
 
 | Section | Content |
 |:---|:---|
-| 1. Identification | Name, version, developers, contact, endorsement tier, and the full three-axis classification |
+| 1. Identification | Name, instrument version, Standard edition, developers, contact, endorsement tier and three-axis classification |
 | 2. Construct coverage | What is measured, the theory behind it, and what it explicitly does not measure |
-| 3. Component mapping | Coverage of each ALiF component: direct, partial, indirect or none |
+| 3. Component mapping | Direct, partial, indirect or no coverage for each component, with the relevant skill codes |
 | 4. Population and use | Target population, roles, intended use, administration, time, consent, and for organization-level instruments the data owner and authorized respondent |
-| 5. Validation status | Current stage, evidence, content validity index, sample, known limitations and planned work |
-| 6. Scoring and interpretation | Scoring method, profiles produced, recommended uses and cautioned uses |
+| 5. Validation status | Current stage, sample, supporting study or review, content validity index where available, limitations and next test |
+| 6. Scoring and interpretation | Scoring method, output, supported interpretations, prohibited uses and any self-report disclosure |
 | 7. Version history | Changes and their rationale |
 | 8. Access and localization | Access model and license, languages and the validation status of each |
 | 9. Key relationships | Links to other instruments and to the programs that use the instrument |
 
-Some fields are required for all tiers; others only for ALiF Endorsed and ALiF Core. Known limitations are always required: the template treats them as a transparency obligation, not an option.
+Always state known limitations. If a study has yet to be run, say so and leave numerical estimates unreported. Record who may access the evidence and how long it will be kept.
 
 ## Classification comes first
 
-Developers settle all three axes (construct alignment, assessment method, unit of analysis) before completing anything else. Misclassifying the unit of analysis in particular causes errors in instrument selection, ethical review and program alignment. Organization-level entries must also state how institutional consent is obtained, who may respond on the organization's behalf, and who owns the data.
+1. **Construct alignment.** Does the instrument address AI literacy directly, a complementary construct such as readiness, or an adjacent condition such as infrastructure?
+2. **Assessment method.** Does it use self-report, observation, performance or mixed methods?
+3. **Unit of analysis.** Does the result describe an individual, a team or an organization?
+
+For an organization, identify the authorized respondent, institutional consent process and data owner. A team result cannot establish the skills of an individual member.
 
 ## Worked examples and the quick form
 
-The template includes worked entries for the [ALiF self-assessment questionnaire]({{ '/instruments/alif-saq/' | relative_url }}) and the [HP Readiness Survey]({{ '/instruments/hp-readiness-survey/' | relative_url }}), and planned entries for the [OLD Maturity Assessment]({{ '/instruments/old-maturity-assessment/' | relative_url }}) and the [OLD Infrastructure and Culture Audit]({{ '/instruments/old-infrastructure-culture-audit/' | relative_url }}). A shorter Quick Registry Form is used for entry at the ALiF Referenced tier.
+### Fictional entry for a local pilot
+
+This example illustrates how to document an instrument before testing. It has no registration or endorsement.
+
+| Field | Example entry |
+|:---|:---|
+| Identity | Handover review sheet v0.1, mapped to ALiF Standard v2.0. The simulation lead owns the sheet and handles questions. |
+| Classification | Direct alignment / observation / team |
+| Coverage | Partial Critical Evaluation (EVA.1). An observer records whether the team checks a claim against a fictional source. The other four components are outside scope. |
+| Use | Volunteer teaching teams agree to a ten-minute [simulated handover]({{ '/programs/practice-cases/' | relative_url }}#simulated-handover) and a debrief. |
+| Interpretation | A short description of the verification step guides the next lesson. No score, level assignment or individual comparison. |
+| Evidence | Untested. No sample or reliability estimate. Two observers will independently review the same fictional exercise and discuss disagreements. |
+| Access | First local version, English only. No translation tested. Educators keep anonymous notes until the debrief, then discard them. |
+
+For a self-report example, review the [ALiF self-assessment questionnaire]({{ '/instruments/alif-saq/' | relative_url }}). Contrast its intended use with the [HP Readiness Survey]({{ '/instruments/hp-readiness-survey/' | relative_url }}). The shorter Quick Registry Form for the [ALiF Referenced tier]({{ '/governance/endorsement-tiers/' | relative_url }}) records self-declared alignment and receives a completeness check.
 
 ## Versions
 

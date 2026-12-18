@@ -22,6 +22,13 @@
 .rd-contents a{display:block;padding:.68rem 0;color:var(--muted)}
 .rd-contents a:focus-visible,.rd-related li a:focus-visible{outline-offset:-1px}
 .rd-body{min-width:0;font:400 clamp(1rem,1.3vw,1.1rem)/1.78 var(--sans)}
+.rd-body [dir=rtl]{display:block;text-align:right;line-height:1.8;font-size:1.12em}
+.rd-body code{font-size:.9em;overflow-wrap:anywhere}
+.rd-body .files{list-style:none;margin:1.2rem 0;padding:0;display:flex;flex-wrap:wrap;gap:1rem}
+.rd-body .files li{flex:1 1 12.75rem;padding:0;margin:0}
+.rd-body .files a{background:var(--tint);border:1px solid var(--line);display:block;padding:1.1rem 1.35rem;font-size:1.1rem;font-weight:500;text-decoration:none}
+.rd-body .files a:hover{border-color:var(--accent)}
+.rd-body .files a span{display:block;color:var(--muted);font-size:.88rem;margin-top:.2rem}
 .rd-body h2,.rd-body h3{margin:1.4em 0 .5em;font:400 clamp(2.05rem,3.05vw,3rem)/1.12 var(--serif);letter-spacing:-.033em;text-wrap:balance}
 .rd-body h3{font-size:clamp(1.62rem,2.15vw,2rem)}
 .rd-body p{margin:.8em 0 1.25em}
@@ -85,7 +92,13 @@
   .rd .rd-contents,.rd .rd-trail,.rd .rd-related,.rd .rd-explore{display:none}
   .rd .rd-grid,.rd .rd-intro{display:block;padding:1rem 0}
   .rd .rd-facts{margin:1rem 0}
-  .rd .table-wrap{overflow:visible;break-inside:avoid}
+  .rd .table-wrap{overflow:visible;break-inside:auto}.rd tr{break-inside:avoid}.rd thead{display:table-header-group}
   .rd table{min-width:0}
   .rd :is(h2,h3){break-after:avoid}
 }
+.rd-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem 1rem;margin:0 0 2rem;border-bottom:1px solid var(--line);padding-bottom:1.35rem;color:var(--accent);font-size:.87rem}
+.rd-actions button{border:1px solid var(--accent);padding:.5rem 1rem;border-radius:2rem;font-weight:500}
+.rd-actions button:first-child,.rd-actions button:hover{background:var(--accent);color:var(--paper)}
+.rd-actions button:focus-visible{outline-color:var(--accent)}
+.rd-actions textarea{width:100%;font:inherit;color:var(--ink);background:var(--tint)}
+@media print{.rd-actions{display:none}}

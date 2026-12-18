@@ -37,16 +37,18 @@ html:not(.js-enabled) .js{display:none!important}
 .theme svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.5;fill:none}
 [data-theme="dark"] .theme svg{fill:var(--frost)}
 .author{gap:.4rem;color:var(--frost);white-space:nowrap}
-.opening{display:grid;grid-template-columns:1.07fr 1fr;gap:5%;align-items:center;padding-block:clamp(3rem,5.2vw,5rem)}
+.opening{display:grid;grid-template-columns:1.25fr 1fr;gap:3%;align-items:center;padding-block:clamp(2.6rem,4.4vw,4.8rem)}
 .hero .eyebrow,.hero .line-link{color:var(--frost)}
 .hero .eyebrow{margin-bottom:2.05rem}
-.hero h1{font-size:clamp(5rem,8.5vw,8.6rem);letter-spacing:-.057em;line-height:.91;margin-left:-.035em}
-.hero p{max-width:49ch;color:#d7e4db;font-size:clamp(1rem,1.38vw,1.23rem);line-height:1.58;margin-top:1.32rem}
+.hero h1{font-size:min(6.5vw,5.55rem);letter-spacing:-.052em;line-height:1.02;margin-left:-.035em}
+.hero em{color:var(--frost);font-weight:400}
+.hero .eyebrow span{padding-inline:.25rem}
+.hero p{max-width:52ch;color:#d7e4db;font-size:clamp(1rem,1.38vw,1.23rem);line-height:1.58;margin-top:1.32rem}
 .actions{gap:1.6rem;flex-wrap:wrap;margin-top:2rem}
 .primary{border-radius:999px;padding:.9rem 1.4rem;background:var(--frost);color:var(--pine);font-size:.95rem;font-weight:500;gap:1rem;line-height:1.4}
 .primary:hover{background:#c8efcc;text-decoration:none}
 .primary:focus-visible{outline-color:var(--frost)}
-.figure{width:min(100%,500px);justify-self:center}
+.figure{width:min(95%,465px);justify-self:center}
 .wheel{display:block;width:100%;overflow:visible}
 .wheel text{font:500 14px var(--sans);letter-spacing:.05em}
 .wheel .centre{font:500 29px var(--serif);letter-spacing:-.035em}
@@ -61,7 +63,25 @@ html:not(.js-enabled) .js{display:none!important}
 .release .line-link{margin-left:.5em}
 .release strong{margin-right:.45rem}
 .release strong:before{display:inline-block;content:"";width:8px;height:8px;border-radius:100%;background:var(--accent);margin-right:.6rem}
-.block{padding-block:clamp(3rem,6vw,6rem)}
+.block{padding-block:clamp(3rem,5.4vw,5.25rem)}
+.adoption,.international .wrap{display:grid;grid-template-columns:43% 50%;gap:7%}
+.adoption h2{font-size:clamp(2.45rem,4.1vw,3.95rem);text-wrap:pretty}
+.adopt-intro p,.localize p{color:var(--muted);font-size:1.04rem;line-height:1.68;max-width:54ch;margin-top:1.05rem}
+.adopt-intro .line-link{margin-top:1.4rem}
+.kit{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.kit a{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(.9rem,1.6vw,1.5rem);padding:1.25rem 0;border-top:1px solid var(--line)}
+.kit h3{font-size:clamp(1.55rem,2.3vw,2rem)}
+.kit p{font-size:.91rem;color:var(--muted);margin-top:.25rem}
+.kit span{color:var(--accent);font-size:.77rem;margin-top:.24rem;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.kit span:last-child{font-size:1.32rem;line-height:1}
+.kit a:hover{text-decoration:none}
+.kit a:is(:hover,:focus-visible) h3{color:var(--accent);text-decoration:underline;text-underline-offset:.14em;text-decoration-thickness:1px}
+.international{background:var(--tint);border-block:1px solid var(--line)}
+.international .wrap{padding-block:clamp(2.6rem,4.6vw,4.5rem);align-items:center}
+.international h2{font-size:clamp(2.35rem,3.5vw,3.35rem)}
+.localize p{margin:0;max-width:none}
+.localize nav{display:flex;flex-wrap:wrap;gap:.65rem 1.2rem;margin-top:1.3rem}
+.localize .line-link{gap:.35rem;font-size:.9rem}
 .section-top{align-items:flex-end}
 .section-top a{margin-bottom:.55rem}
 .dek,.saq p,.choices p,.routes p{color:var(--muted);line-height:1.65}
@@ -110,10 +130,10 @@ footer p{font-size:.82rem;color:#c1d8ca;margin-top:1rem}
 .miss h1{font-size:4rem;margin-bottom:2rem}
 @media(max-width:1030px){
  .mast-row{gap:1rem}.edition{padding-left:1rem}
- .actions{gap:1.2rem}.opening{grid-template-columns:1.12fr 1fr;gap:3%}
+ .actions{gap:1.2rem}.opening{grid-template-columns:1.27fr 1fr;gap:3%}
  .selectors a{padding:.9rem}
 }
-@media(max-width:920px){
+@media(max-width:990px){
  .mast-row{display:grid;grid-template-columns:auto 1fr auto auto;gap:0 1rem;padding-top:1rem}
  .mast nav{grid-row:2;grid-column:1/-1;margin-left:0;gap:1.65rem;padding-block:.9rem}
  .selectors{grid-template-columns:repeat(3,1fr)}
@@ -124,7 +144,14 @@ footer p{font-size:.82rem;color:#c1d8ca;margin-top:1rem}
 @media(max-width:740px){
  .opening{grid-template-columns:1fr;gap:2rem;padding-bottom:2rem}
  .figure{width:min(94%,380px)}
- .hero h1{font-size:clamp(4rem,17.5vw,6rem)}
+ .hero h1{font-size:min(11.9vw,4.75rem)}
+ .adoption,.international .wrap{grid-template-columns:1fr;gap:2.5rem}
+ .international .wrap{gap:1rem}
+ .international .eyebrow{margin-bottom:.8rem}
+ .adopt-intro p{max-width:none}
+ .kit a{padding:1.1rem 0}
+ .kit p{font-size:.88rem}
+ .kit span{margin-top:.12rem}
  .hero .eyebrow{margin-bottom:1.65rem}
  .selectors{grid-template-columns:repeat(2,1fr)}
  .selectors a:last-child{grid-column:1/-1;flex-direction:row;align-items:center;gap:.6rem}
@@ -145,7 +172,7 @@ footer p{font-size:.82rem;color:#c1d8ca;margin-top:1rem}
  .mast-row{grid-template-columns:auto 1fr auto;gap:0 .6rem}
  .mast .brand{font-size:1.47rem;gap:.3rem}
  .edition{font-size:.8rem;line-height:1.25;padding-left:.65rem}
- .mast nav{font-size:.82rem;gap:.8rem;justify-content:space-between}
+ .mast nav{font-size:clamp(.7rem,3.18vw,.86rem);gap:.25rem;justify-content:space-between}
  .mast .author{display:none}
  .actions{gap:1.1rem 1rem}
  .actions a{font-size:.86rem;gap:.4rem}
@@ -162,4 +189,4 @@ footer p{font-size:.82rem;color:#c1d8ca;margin-top:1rem}
  .wheel .petal{transition:fill-opacity .2s}
  .primary,.selectors a{transition:background .18s}
 }
-@media print{.mast,.theme,.actions,footer,.read-links,.figure,.skip{display:none!important}.hero,.paths,.release{background:transparent;color:#111}.hero p,.hero .eyebrow{color:#111}.opening{display:block}.wrap{width:100%}.hero h1{font-size:36pt}.block,.opening{padding-block:1rem}}
+@media print{.mast,.theme,.actions,footer,.read-links,.figure,.skip{display:none!important}.hero,.paths,.release{background:transparent;color:#111}.hero p,.hero em,.hero .eyebrow{color:#111}.opening{display:block}.wrap{width:100%}.hero h1{font-size:36pt}.block,.opening{padding-block:1rem}}

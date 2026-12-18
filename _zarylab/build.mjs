@@ -6,6 +6,8 @@ import MarkdownIt from 'markdown-it'
 import {load} from 'cheerio'
 import {renderMap} from './map.mjs'
 import {detail} from './reader.mjs'
+import {pilot} from './pilot.mjs'
+import {records,csv} from './exchange.mjs'
 import {home, layout, esc} from './page.mjs'
 
 process.chdir(dirname(fileURLToPath(import.meta.url)))
@@ -37,7 +39,9 @@ function collect(dir){
  }
 }
 sections.forEach(collect)
-if(pages.length!==50)throw Error('Check source inventory '+pages.length)
+const worksheet={path:'/pilot/',title:'Pilot record',summary:'Run a local ALiF 2.0 pilot with a fictional example or start a blank worksheet. Map skills, document practice and supervision, and record a review decision.',audience:'Educators, supervisors and implementation teams'}
+pages.push(worksheet)
+if(pages.length!==56)throw Error('Check source inventory '+pages.length)
 const comps=['tec','eva','pra','eth','dat'].map(code=>{
  const doc=pages.find(p=>p.path==='/standard/components/'+code+'/')
  const $=load(doc.body,{},false)
@@ -49,9 +53,12 @@ if(skills.length!==16||skills.some(s=>s.levels.length!==3))throw Error('Expected
 rmSync(out,{recursive:true,force:true});mkdirSync(out)
 const put=(f,v)=>{const p=join(out,f);mkdirSync(dirname(p),{recursive:true});writeFileSync(p,v)}
 cpSync('assets',join(out,'assets'),{recursive:true})
-for(const file of ['theme.js','style.css','reader.css','explore.js','map.css','map.js'])cpSync(file,join(out,'assets',file))
-for(const p of pages)put(p.path+'index.html',layout(p,detail(p),root))
-const main={title:'The ALiF Standard',path:'/',summary:'Explore ALiF Standard v2.0, the stable edition of the AI Literacy Framework for health care and higher education. Compare 16 sub-competencies at three levels.'}
+for(const file of ['theme.js','style.css','reader.css','explore.js','map.css','map.js','templates.js','pilot.css','pilot.js'])cpSync(file,join(out,'assets',file))
+const exported=records(comps,root)
+put('data/v2.0/competencies.json',JSON.stringify(exported,null,2)+'\n')
+put('data/v2.0/competencies.csv',csv(exported))
+for(const p of pages)put(p.path+'index.html',layout(p,p===worksheet?pilot(comps):detail(p),root))
+const main={title:'ALiF · A global standard for AI literacy',path:'/',summary:'ALiF 2.0 connects individual AI skills with institutional responsibility for learning. Run a pilot, plan supervised practice and review evidence of adoption.'}
 put('index.html',layout(main,home(comps,renderMap(pages)),root))
 put('404.html',layout({path:'/404.html',title:'Page not found',summary:'Return to the ALiF Standard.'},'<section class="wrap miss"><h1>Page not found</h1><a class="line-link" href="/#layers">Browse the ecosystem map →</a></section>',root))
 put('robots.txt','User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n')
@@ -64,9 +71,15 @@ put('_headers',`/*
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+/data/v2.0/*
+  Access-Control-Allow-Origin: *
+  X-Robots-Tag: noindex
+/data/v2.0/competencies.csv
+  Content-Type: text/csv; charset=utf-8
+  Content-Disposition: attachment; filename="ALiF-2.0-competencies.csv"
 https://:version.alifstandard-zarylab.pages.dev/*
   X-Robots-Tag: noindex
 https://alifstandard-zarylab.pages.dev/*
   X-Robots-Tag: noindex
 `)
-console.log('Built 1 map, '+pages.length+' articles and '+skills.length*3+' level descriptors')
+console.log('Built 1 map, '+pages.length+' resources and '+skills.length*3+' level descriptors')

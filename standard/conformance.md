@@ -18,6 +18,8 @@ related:
   - {title: "Implementation Pathway Model", url: "/companions/implementation-pathway-model/"}
 ---
 
+Use the [evidence checklist]({{ '/adoption/evidence-checklist/' | relative_url }}) to identify what applies and what to show a reviewer. A [pilot record]({{ '/pilot/' | relative_url }}) documents a local trial. Completing one does not establish alignment or conformance.
+
 ## Two ways to adopt ALiF
 
 Every organization, program and instrument that uses ALiF states its relationship to the Standard in one of two ways.

@@ -11,6 +11,7 @@ audience: "Organizations that implement ALiF for their own staff, trainees or st
 updated: "December 2026"
 parent: {title: "The ALiF Standard", url: "/standard/"}
 related:
+  - {title: "Learning Conditions Statement template", url: "/adoption/learning-conditions-template/"}
   - {title: "Conformance requirements", url: "/standard/conformance/"}
   - {title: "Implementation Pathway Model", url: "/companions/implementation-pathway-model/"}
   - {title: "Institutional Adoption Guide", url: "/companions/institutional-adoption-guide/"}
@@ -42,4 +43,4 @@ It does not set minimum levels of provision. It asks organizations to state what
 
 ## Timing
 
-Organizations making a conformance claim 12 months or more after the release of ALiF 2.0 must have a Statement in place when they make the claim. Organizations that claim conformance earlier must have a Statement by the end of the 18-month transition period. A template is planned for version 2.0 of the [Implementation Pathway Model]({{ '/companions/implementation-pathway-model/' | relative_url }}).
+Organizations making a conformance claim 12 months or more after the release of ALiF 2.0 must have a Statement in place when they make the claim. Organizations that claim conformance earlier must have a Statement by the end of the 18-month transition period. Use the [working template and fictional example]({{ '/adoption/learning-conditions-template/' | relative_url }}) to prepare a Statement. The template is available separately while the next edition of the [Implementation Pathway Model]({{ '/companions/implementation-pathway-model/' | relative_url }}) is in development.

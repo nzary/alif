@@ -21,6 +21,8 @@ related:
 
 The Standard says what AI literacy is. The Implementation Pathway Model shows how an institution can build it: how to assess where people start, decide what to teach first, design pathways for different roles, and keep conformance up to date. It is informative guidance, not a set of requirements.
 
+To try the approach on one task, use the [pilot guide]({{ '/adoption/pilot-guide/' | relative_url }}) and [pilot record]({{ '/pilot/' | relative_url }}). Working materials for ALiF 2.0 include a [statement template]({{ '/adoption/learning-conditions-template/' | relative_url }}) and an [evidence checklist]({{ '/adoption/evidence-checklist/' | relative_url }}).
+
 ## Five phases of adoption
 
 | Phase | Focus | Indicative duration | Output |
