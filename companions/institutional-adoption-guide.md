@@ -8,8 +8,8 @@ status: active
 status_label: "Active (v1.0)"
 version: "v1.0 · v2.0 in development"
 audience: "Senior leaders, deans, department heads, governance committees"
-updated: "October 2026"
-v2_note: "Version 2.0 will add the Learning Conditions Statement to the adoption charter, decision rights for how assessment results may and may not be used, and default role levels aligned with Data Literacy First."
+updated: "December 2026"
+v2_note: "The next edition of the guide will add the Learning Conditions Statement to the adoption charter, assign responsibility for how assessment results are used, and set default role levels in line with Data Literacy First."
 related:
   - {title: "Conformance requirements", url: "/standard/conformance/"}
   - {title: "Implementation Pathway Model", url: "/companions/implementation-pathway-model/"}
@@ -31,4 +31,4 @@ The Implementation Pathway Model describes the work of adoption. The Adoption Gu
 
 ## Changes in version 2.0
 
-Decisions about progression will have to follow the proposed rule on decisions about individuals: self-assessment results cannot be used, and levels used in such decisions must come from assessments validated for that purpose. The worked example will be rewritten as a prospective case.
+Institutions must exclude self-assessment results from progression decisions. Any level used to decide progression must come from an assessment validated for that purpose. The next edition of the guide will illustrate these requirements with a prospective case.

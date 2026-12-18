@@ -1,6 +1,6 @@
 # ALiF ecosystem website
 
-Source for https://ecosystem.alif.nexus, published with GitHub Pages from the `main` branch. GitHub builds the site with Jekyll automatically.
+ALiF Standard v2.0 is the stable edition at [Zary Lab](https://alifstandard.zarylab.net/). The [production build](_zarylab/README.md) uses the same Markdown as the legacy GitHub Pages site on `main`. Publish the Zary Lab build separately after updating the sources.
 
 ## Structure
 
@@ -8,7 +8,7 @@ Source for https://ecosystem.alif.nexus, published with GitHub Pages from the `m
 - `_layouts/item.html`: the shared template for every detail page.
 - `assets/css/pages.css`, `assets/js/theme.js`: styles and the light/dark theme switch for detail pages.
 - Detail pages (Markdown with a front matter header):
-  - `standard/`: the Standard, v2.0 proposal, levels, conformance, Data Literacy First, Learning Conditions Statement
+  - `standard/`: the Standard, v2.0 release notes, levels, conformance, Data Literacy First, Learning Conditions Statement
   - `standard/components/`: the five components and their sub-competencies
   - `companions/`: Implementation Pathway Model, Institutional Adoption Guide
   - `governance/`: Versioning and Review Policy

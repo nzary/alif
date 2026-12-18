@@ -3,14 +3,14 @@ layout: item
 title: "ALiF 2.0 public consultation"
 layer_label: "ALiF 2.0"
 layer_key: l1
-summary: "Tell us what you think of the proposed ALiF 2.0 before it is finalized."
-status: proposed
-status_label: "Opens 2 November 2026"
-version: "Closes 1 January 2027 (60 days)"
-audience: "Anyone who would use ALiF or be affected by it"
-updated: "October 2026"
+summary: "The consultation schedule and questions about how organizations put ALiF 2.0 into practice."
+status: referenced
+status_label: "Consultation schedule"
+version: "2 November 2026 to 1 January 2027"
+audience: "People who use ALiF and those affected by its implementation"
+updated: "December 2026"
 related:
-  - {title: "ALiF Standard v2.0 (proposed)", url: "/standard/v2/"}
+  - {title: "ALiF Standard v2.0", url: "/standard/v2/"}
   - {title: "Data Literacy First", url: "/standard/data-literacy-first/"}
   - {title: "Learning Conditions Statement", url: "/standard/learning-conditions-statement/"}
   - {title: "Versioning and Review Policy", url: "/governance/versioning-policy/"}
@@ -18,20 +18,16 @@ related:
 
 ## In short
 
-ALiF describes the AI skills that people in health care and universities need. The proposed changes would ask employers and universities that use ALiF to show how people get time, practice, supervision and a say when AI changes their work, and would stop self-assessment scores being used in decisions about individuals. We want to know what you think.
+[ALiF Standard v2.0]({{ '/standard/v2/' | relative_url }}) is the stable edition. The consultation focuses on how organizations protect opportunities to learn when AI changes work and how they use assessment results.
 
 ## Who should respond
 
-Educators, clinicians and other professionals, trainees and students, administrative and support staff, managers, people who design training or assessments, regulators and policy makers, and researchers. You do not need to answer every question. A short answer on one point is useful.
+The questions concern staff, students, trainees, supervisors, educators, program designers, researchers, regulators and policy makers. Each group can identify where changes in daily work affect the chance to practice a skill or receive feedback.
 
-## Is it safe to respond?
+## Consultation materials
 
-Your response will not be shared with your manager, department, human resources or academic office, and will play no part in any decision about you. You do not have to give your name, and there will be an anonymous way to respond.
-
-## How to respond
-
-The consultation document, the response form and the draft Standard will be published here when the consultation opens on 2 November 2026. Responses will be welcome in Arabic or English, and there will be online sessions for people who prefer to comment in conversation.
+The published consultation schedule runs from 2 November 2026 to 1 January 2027. This page does not collect responses or provide a submission form.
 
 ## What happens next
 
-A summary of responses, and a table showing how each point was handled, will be published with the revised draft in February 2027. The revised draft will then be open for a further 30 days of comment. ALiF 2.0 is planned for release in the second quarter of 2027.
+The [Versioning and Review Policy]({{ '/governance/versioning-policy/' | relative_url }}) describes how the review process handles feedback. Organizations adopting the stable edition can check the [conformance requirements]({{ '/standard/conformance/' | relative_url }}) and the [migration timeline]({{ '/standard/v2/' | relative_url }}#timeline).

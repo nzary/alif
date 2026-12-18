@@ -8,7 +8,7 @@ status: review
 status_label: "Concept paper under peer review"
 version: "Conceptual article under review at PLOS ONE"
 audience: "Senior leaders, AI governance and learning leads, researchers"
-updated: "October 2026"
+updated: "December 2026"
 v2_note: "ALiF 2.0 settles one name and definition for the fourth dimension, 'governance and pipeline', replacing the several names used across earlier documents."
 related:
   - {title: "OLD concept paper", url: "/research/old-concept-paper/"}
@@ -39,7 +39,7 @@ The conceptual article sets out six testable propositions and a 16-item diagnost
 
 ## How it works across the ALiF layers
 
-**Layer 1: Standard.** OLD supplies the organizational-level theory behind the Standard's informative section on organizational context, which recommends that organizations assess their learning debt when planning adoption. It also underpins the data literacy threshold: when evaluation or ethics are prioritized, data understanding and data management are developed alongside them. ALiF 2.0 proposes this as [Data Literacy First]({{ '/standard/data-literacy-first/' | relative_url }}).
+**Layer 1 · Standard.** The Standard recommends that organizations assess their learning debt when planning adoption. OLD also informs [Data Literacy First]({{ '/standard/data-literacy-first/' | relative_url }}). ALiF 2.0 requires programs to teach data understanding and management before or alongside the first evaluation or ethics activity.
 
 **Layer 2: Measurement.** OLD generates organizational measurement constructs. The [OLD Maturity Assessment]({{ '/instruments/old-maturity-assessment/' | relative_url }}) measures how much debt exists on each dimension, the [OLD Infrastructure and Culture Audit]({{ '/instruments/old-infrastructure-culture-audit/' | relative_url }}) explains why, and the OLDD offers a short diagnostic.
 

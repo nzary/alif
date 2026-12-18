@@ -71,9 +71,26 @@ for (const id of ['layers','layer-1','layer-2','layer-3','layer-4','governance',
   assert.ok(documents.get('/').ids.has(id), 'Missing map section #' + id)
 }
 assert.equal(home('#entry-points details').length, 5)
-assert.match(home('.release').text(), /current.*v1\.0r1.*2\.0.*propos/is)
-assert.match(documents.get('/standard/').$('main').text(), /current.{0,25}v1\.0r1/is)
-assert.match(documents.get('/standard/v2/').$('main h1').text(), /2\.0.*propos/i)
+assert.match(home('.hero .eyebrow').text(), /v2\.0/)
+assert.match(home('.release').text(), /Current edition\s+v2\.0 · Stable/)
+assert.equal(home('.release a').attr('href'), '/standard/v2/')
+assert.equal(documents.get('/standard/v2/').$('main h1').text(), 'ALiF Standard v2.0')
+assert.match(documents.get('/consultation/').$('.rd-facts').text(), /2 November 2026 to 1 January 2027/)
+for (const fragment of [
+  '/standard/conformance/#proposed-for-alif-2-0', '/standard/conformance/#proposed-for-alif-20',
+  '/standard/data-literacy-first/#the-proposed-requirement',
+  '/consultation/#is-it-safe-to-respond', '/consultation/#how-to-respond'
+]) verifyURL('/', fragment)
+for (const [route, { $ }] of documents) {
+  assert.match($('footer p').text(), /ALiF Standard v2\.0/, route)
+  const text = [$('body').text(), $('title').text(), $('meta[name="description"]').attr('content')].join(' ')
+  const stale = text.match(/ALiF (?:Standard )?v?2\.0 (?:is a proposal|\(proposed\)|proposal|draft)|proposed (?:for |in )?ALiF (?:Standard )?v?2\.0|current (?:standard )?(?:remains )?\(?v1\.0r1/i)
+  if (stale) errors.push(route + ' contains an obsolete release label: ' + stale[0])
+  if (!route.startsWith('/standard/')) continue
+  assert.equal($('.rd-facts dd').eq(0).text(), 'Stable', route)
+  assert.match($('.rd-facts dd').eq(1).text(), /ALiF Standard v2\.0/, route)
+  assert.equal(home(`.atlas-row > a[href="${route}"]`).parent().attr('data-kind'), 'core', route)
+}
 assert.equal(home('[data-lvl]').length, 3)
 const components = JSON.parse(home('#skills-data').text())
 const codes = ['tec','eva','pra','eth','dat']

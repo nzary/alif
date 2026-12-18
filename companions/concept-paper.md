@@ -8,7 +8,7 @@ status: current
 status_label: "Published as a preprint (v2)"
 version: "v2 · to be reissued as v2.0 for ALiF 2.0"
 audience: "Researchers and anyone who wants the reasoning behind ALiF"
-updated: "October 2026"
+updated: "December 2026"
 parent: {title: "The ALiF Standard", url: "/standard/"}
 related:
   - {title: "The ALiF Standard", url: "/standard/"}
@@ -35,4 +35,4 @@ The Architecture Document recommends that researchers start with the Concept Pap
 
 ## What comes next
 
-Companion documents are being reissued as version 2.0 alongside ALiF 2.0. The structure of ALiF (five components, sixteen sub-competencies, three levels) is unchanged, so the core model described in the Concept Paper still holds. Further details of the reissued paper will be published when available.
+ALiF 2.0 retains the five components, sixteen sub-competencies and three levels described in the Concept Paper. A revised edition of the paper is planned.

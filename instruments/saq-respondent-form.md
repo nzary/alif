@@ -8,9 +8,9 @@ status: active
 status_label: "Active (v2)"
 version: "v2"
 audience: "Learners and staff taking the self-assessment; coordinators who administer it"
-updated: "October 2026"
+updated: "December 2026"
 parent: {title: "ALiF Self-Assessment Questionnaire (ALiF-SAQ)", url: "/instruments/alif-saq/"}
-v2_note: "Items are expected to stay the same. Under ALiF 2.0, the documentation given to respondents would state that self-assessment results cannot be used in decisions about individuals."
+v2_note: "Your results can help you plan what to learn. They are not validated for decisions about you, and ALiF 2.0 prohibits their use in decisions such as hiring, promotion or training placement."
 related:
   - {title: "ALiF-SAQ Administrator Guide", url: "/instruments/saq-administrator-guide/"}
   - {title: "Components and sub-competencies", url: "/standard/components/"}

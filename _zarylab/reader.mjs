@@ -4,23 +4,28 @@ const esc = value => String(value ?? '').replaceAll('&','&amp;').replaceAll('<',
 const link = item => `<a href="${esc(item.url)}">${esc(item.title)}</a>`
 const divider = '<span aria-hidden="true">/</span>'
 
-function proposal(doc) {
-  if (doc.status === 'proposed') {
-    return `<aside class="rd-note" aria-label="Proposal status">
-      <strong>ALiF 2.0 proposal</strong>
-      <p>These changes are under review. For current requirements, refer to <a href="/standard/">ALiF Standard v1.0r1</a>.</p>
-    </aside>`
-  }
+// Keep links to renamed sections from both Jekyll and the earlier Zary Lab edition.
+const previousAnchors = {
+  '/standard/conformance/': ['additional-requirements-in-alif-2-0', 'proposed-for-alif-2-0', 'proposed-for-alif-20'],
+  '/standard/data-literacy-first/': ['the-requirement', 'the-proposed-requirement'],
+  '/consultation/': ['consultation-materials', 'is-it-safe-to-respond', 'how-to-respond']
+}
+
+function editionNote(doc) {
   if (!doc.v2_note) return ''
-  return `<aside class="rd-note" aria-label="Proposed changes">
-    <strong>Proposed in ALiF 2.0</strong>
+  return `<aside class="rd-note" aria-label="ALiF Standard v2.0">
+    <strong>ALiF Standard v2.0</strong>
     <p>${esc(doc.v2_note)}</p>
-    <a href="/standard/v2/">Review the proposal →</a>
+    <a href="/standard/v2/">See what changed in 2.0 →</a>
   </aside>`
 }
 
 function formatBody(doc) {
   const $ = load(doc.body, {}, false)
+  const [heading, ...anchors] = previousAnchors[doc.path] || []
+  for (const id of anchors) {
+    $('#'+heading).prepend(`<span class="rd-anchor" id="${id}" aria-hidden="true"></span>`)
+  }
   const skills = []
   $('.subcomp').each((_, el) => {
     const part = $(el)
@@ -80,7 +85,7 @@ export function detail(doc) {
         <ol>${outline}</ol>
       </nav>
       <div class="rd-body">
-        ${proposal(doc)}
+        ${editionNote(doc)}
         ${body}
         ${reflection}
         <section class="rd-related" aria-labelledby="rd-related">

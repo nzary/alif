@@ -8,20 +8,20 @@ status: development
 status_label: "In development"
 version: "Being designed for ALiF 2.0; not yet delivered"
 audience: "Learners, educators, researchers, clinicians and administrators who have completed the foundation level"
-updated: "October 2026"
-v2_note: "FAIM will be designed against ALiF 2.0. DAT.1 and DAT.2 are developed before or alongside the first EVA and ETH modules, and entry and progression are expected to rest on demonstrated evidence rather than self-assessment results."
+updated: "December 2026"
+v2_note: "The design follows Data Literacy First. FAIM plans to use demonstrated performance for entry and progression, as ALiF 2.0 excludes self-assessment scores from those decisions."
 related:
   - {title: "AI Launchpad (20 to 25 hour foundation program)", url: "/programs/ai-launchpad/"}
   - {title: "SAIL Leadership Track", url: "/programs/sail/"}
   - {title: "PRIME Mastery Tracks", url: "/programs/prime/"}
   - {title: "Data Literacy First", url: "/standard/data-literacy-first/"}
   - {title: "Learning Conditions Statement", url: "/standard/learning-conditions-statement/"}
-  - {title: "ALiF Standard v2.0 (proposed)", url: "/standard/v2/"}
+  - {title: "ALiF Standard v2.0", url: "/standard/v2/"}
 ---
 
 ## Status
 
-FAIM is in development. It is not being delivered. It will be designed against ALiF 2.0, which is itself in development (public consultation from 2 November 2026 to 1 January 2027, release planned for the second quarter of 2027). What follows describes design intentions taken from draft planning documents. Details will change and will be published when the design is complete.
+FAIM is in development and has yet to begin delivery. The program uses the stable ALiF Standard v2.0 as its design reference. The plans below may change as the design develops.
 
 ## What FAIM is for
 
@@ -56,7 +56,7 @@ Content on agentic AI and an Arabic adaptation are also planned.
 
 ## Entry
 
-Entry is planned to require completion of the foundation level. Because ALiF 2.0 proposes that self-assessment results are not used in decisions about individuals, FAIM is expected to rely on demonstrated evidence, not self-assessment scores, to decide who can enter or move on.
+Applicants are expected to complete the foundation level before entering FAIM. ALiF 2.0 prohibits using self-assessment results to decide who can enter or progress.
 
 ## Versioning and alignment
 

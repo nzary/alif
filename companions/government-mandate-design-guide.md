@@ -8,9 +8,9 @@ status: development
 status_label: "In development (draft v1.0)"
 version: "Draft v1.0 · v2.0 to follow"
 audience: "Chief AI officers, ministry officials, sector regulators"
-updated: "October 2026"
+updated: "December 2026"
 parent: {title: "The ALiF Standard", url: "/standard/"}
-v2_note: "Version 2.0 would align the guide with the proposed ALiF 2.0 requirements: mandating authorities would be encouraged to require a Learning Conditions Statement from organizations in scope, and self-assessment results could not be used as evidence in decisions about individuals."
+v2_note: "The next draft of the guide will address the Learning Conditions Statement and the limits ALiF 2.0 places on using self-assessment results."
 related:
   - {title: "Government Adoption Playbook", url: "/adoption/government-adoption-playbook/"}
   - {title: "Conformance requirements", url: "/standard/conformance/"}
@@ -45,4 +45,6 @@ The guide's central point is that a narrower, well-enforced mandate achieves mor
 
 ## Why it is being revised
 
-The draft relies on self-assessment results as evidence that people have reached a level. Under the proposed ALiF 2.0 [conformance requirements]({{ '/standard/conformance/' | relative_url }}), self-assessment results could not be used in decisions about individuals, and self-report instruments would carry a disclosure duty. No validated ALiF instrument that goes beyond self-report exists yet, so version 2.0 will need to say plainly what mandates can and cannot evidence at present. It will also encourage mandating authorities to require a [Learning Conditions Statement]({{ '/standard/learning-conditions-statement/' | relative_url }}) from organizations in scope, and reflect [Data Literacy First]({{ '/standard/data-literacy-first/' | relative_url }}).
+The draft relies on self-assessment results as evidence that people have reached a level. The ALiF 2.0 [conformance requirements]({{ '/standard/conformance/' | relative_url }}) prohibit using those results in decisions about individuals. Self-report instruments must disclose that their results are not validated for such decisions.
+
+No validated ALiF instrument that goes beyond self-report exists yet. The next edition of the guide will explain what evidence mandates can require. It will also encourage mandating authorities to require a [Learning Conditions Statement]({{ '/standard/learning-conditions-statement/' | relative_url }}) from organizations in scope and reflect [Data Literacy First]({{ '/standard/data-literacy-first/' | relative_url }}).

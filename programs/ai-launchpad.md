@@ -8,8 +8,8 @@ status: active
 status_label: "Active (v2)"
 version: "v2 in the ecosystem register; foundation syllabus v1.1, February 2026"
 audience: "All roles, after the AI Launchpad Course"
-updated: "October 2026"
-v2_note: "The program already develops DAT.1 and DAT.2 before the evaluation and ethics modules, as Data Literacy First will require. It will state its alignment with ALiF 2.0 while keeping its own version number, and its records will be used in line with the proposed rule on decisions about individuals."
+updated: "December 2026"
+v2_note: "AI Launchpad already teaches DAT.1 and DAT.2 before the evaluation and ethics modules, as Data Literacy First requires."
 related:
   - {title: "AI Launchpad Course (2 to 3 hour orientation)", url: "/programs/ai-launchpad-course/"}
   - {title: "FAIM, Foundation of AI Mastery", url: "/programs/faim/"}
@@ -52,4 +52,4 @@ Learners who demonstrate all 16 tasks and the capstone receive a **Certificate o
 
 ## Versioning and alignment
 
-The program follows the ALiF Program Versioning and Review Policy: an annual content check, an alignment review after each Standard release, an assessment validity review every two years with psychometric input, and a major review after each Standard major version. It will state its alignment with ALiF 2.0. Under the proposed ALiF 2.0 rule, participation records beyond completion are not used in decisions about individuals.
+The program follows the ALiF Program Versioning and Review Policy. It has an annual content check, an alignment review after each Standard release, an assessment validity review every two years with psychometric input, and a major review after each major version of the Standard. It will state its alignment with ALiF 2.0. Under ALiF 2.0, organizations must exclude participation records beyond training completion from decisions about individuals.

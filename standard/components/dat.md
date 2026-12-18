@@ -5,24 +5,24 @@ layer_label: "Layer 1 · The ALiF Standard · Component"
 layer_key: l1
 summary: "Understanding data as the foundation for AI systems."
 status: current
-status_label: "Current (v1.0r1)"
-version: "ALiF Standard v1.0r1"
-updated: "October 2026"
+status_label: "Stable"
+version: "ALiF Standard v2.0"
+updated: "December 2026"
 parent: {title: "Components", url: "/standard/components/"}
-v2_note: "DAT.1 and DAT.2 become co-requisites of Critical Evaluation and Ethical Considerations: programs teach them, at least at Foundation level, before or alongside the first EVA or ETH module."
+v2_note: "Conforming programs must teach DAT.1 and DAT.2 at Foundation level or higher before or alongside the first evaluation or ethics activity."
 related:
   - {title: "Technical Understanding (TEC)", url: "/standard/components/tec/"}
   - {title: "Critical Evaluation (EVA)", url: "/standard/components/eva/"}
   - {title: "Practical Application (PRA)", url: "/standard/components/pra/"}
   - {title: "Ethical Considerations (ETH)", url: "/standard/components/eth/"}
   - {title: "The ALiF Standard", url: "/standard/"}
-  - {title: "Data Literacy First (proposed for 2.0)", url: "/standard/data-literacy-first/"}
+  - {title: "Data Literacy First", url: "/standard/data-literacy-first/"}
 ---
 
 <p>Data Literacy is one of the five components of AI literacy in the ALiF Standard. Every conforming implementation addresses all five, with emphasis that varies by professional role.</p>
 <h2>Key elements</h2><ul><li>Data quality assessment</li><li>Data management practices</li><li>Analysis methodologies</li><li>Communication approaches</li></ul>
 <h2>Example competencies</h2><ul><li>Evaluates quality and limitations of datasets</li><li>Manages data collection and processing appropriately</li><li>Analyzes and interprets data for decision-making</li><li>Communicates data insights through effective visualization</li></ul>
-<h2>How it relates to the other components</h2><p>Data Literacy (DAT) as foundational substrate. Data literacy provides the conceptual foundation that the other four components draw upon. Technical Understanding requires grasping how data shapes AI behavior. Critical Evaluation requires assessing data quality to judge output reliability. Practical Application requires working with data inputs and outputs. Ethical Considerations requires understanding data privacy, bias, and representation. While DAT is not a prerequisite that must be completed before other components, weaknesses in data literacy constrain development across the framework.</p>
+<h2>How it relates to the other components</h2><p>Data Literacy (DAT) as foundational substrate. Data literacy provides the conceptual foundation that the other four components draw upon. Technical Understanding requires grasping how data shapes AI behavior. Critical Evaluation requires assessing data quality to judge output reliability. Practical Application requires working with data inputs and outputs. Ethical Considerations requires understanding data privacy, bias, and representation. Under Data Literacy First, DAT.1 and DAT.2 must come before or alongside the first evaluation or ethics activity. Programs can introduce DAT.3 and DAT.4 later.</p>
 <h2>Sub-competencies (4)</h2>
 <section class="subcomp" id="dat-1">
 <h3>DAT.1 Data Understanding</h3><p>The ability to comprehend the nature, types, quality, and limitations of data that underlie AI systems. This sub-competency encompasses recognizing different data types and formats, evaluating data quality and identifying biases within datasets, understanding how data characteristics shape AI system behavior and outputs, and appreciating the constraints that data limitations place on AI reliability.</p>
@@ -40,4 +40,4 @@ related:
 <h3>DAT.4 Data Visualization and Communication</h3><p>The ability to represent and communicate data-driven insights effectively to relevant audiences. This sub-competency encompasses creating clear and accurate data visualizations, selecting appropriate visualization methods for different data types and audiences, interpreting and critically evaluating others’ data presentations, and communicating data-informed conclusions in ways that support decision-making.</p>
 <div class="table-wrap"><table><caption class="sr-only">Level descriptors for DAT.4</caption><thead><tr><th scope="col">Foundation (L1)</th><th scope="col">Intermediate (L2)</th><th scope="col">Advanced (L3)</th></tr></thead><tbody><tr><td>Creates simple, accurate data visualizations. Interprets basic charts and graphs correctly. Communicates data findings in plain language. Recognizes misleading visual representations.</td><td>Designs effective visualizations for different audiences. Selects appropriate visualization methods for data types. Develops data communication strategies for professional contexts. Creates narratives that make data insights accessible.</td><td>Creates data communication systems that connect insights to decision-making at organizational scale. Develops visualization approaches that reveal patterns in complex AI-related data. Mentors others in effective data storytelling.</td></tr></tbody></table></div>
 </section>
-<p class="note">Definitions and level descriptors are quoted from ALiF Standard v1.0r1. The level descriptors are informative; role-specific descriptors are in the Competency Framework.</p>
+<p class="note">The level descriptors are retained from ALiF Standard v1.0r1 as illustrative guidance. The Competency Framework gives role-specific descriptors.</p>

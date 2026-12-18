@@ -7,7 +7,7 @@ summary: "Planned guidance on how ALiF adoption fits government decision-making:
 status: planned
 status_label: "Planned"
 audience: "Government entities, ministries, sector regulators, health authorities"
-updated: "October 2026"
+updated: "December 2026"
 related:
   - {title: "Government Mandate Design Guide", url: "/companions/government-mandate-design-guide/"}
   - {title: "Framework Concordance Tables", url: "/adoption/framework-concordance-tables/"}
@@ -34,7 +34,7 @@ The Playbook is meant to cover the steps around that: how a government reaches t
 
 ## ALiF 2.0 context
 
-Planning for ALiF 2.0 pairs individual competency levels with institutional obligations that a regulator can check, such as the [Learning Conditions Statement]({{ '/standard/learning-conditions-statement/' | relative_url }}), and applies the proposed rule that self-assessment results, participation records beyond completion and AI-use data are not used in decisions about individuals. Government guidance built on ALiF 2.0 is expected to reflect both.
+ALiF 2.0 pairs individual competency levels with institutional obligations that a regulator can check, such as the [Learning Conditions Statement]({{ '/standard/learning-conditions-statement/' | relative_url }}). Organizations must exclude self-assessment results, participation records beyond training completion and AI-use data from decisions about individuals. The planned playbook will address both obligations.
 
 ## Status
 

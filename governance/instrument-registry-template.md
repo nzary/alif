@@ -8,8 +8,8 @@ status: current
 status_label: "Current (v1.2)"
 version: "v1.2, February 2026 · v2.0 in development"
 audience: "Instrument developers, reviewers, adopters choosing instruments"
-updated: "October 2026"
-v2_note: "Version 2.0 would add a field declaring whether an instrument is self-report, supporting the proposed disclosure duty for self-report instruments and the rule that self-assessment results are not used in decisions about individuals."
+updated: "December 2026"
+v2_note: "The next version of the template will identify self-report instruments. Under ALiF 2.0, these instruments must disclose that their results are not validated for decisions about individuals."
 related:
   - {title: "Architecture Document", url: "/governance/architecture-document/"}
   - {title: "Endorsement tiers", url: "/governance/endorsement-tiers/"}

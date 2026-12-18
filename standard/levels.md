@@ -5,9 +5,9 @@ layer_label: "Layer 1 · The ALiF Standard"
 layer_key: l1
 summary: "Three progression levels describe how AI literacy develops, from essential understanding to leadership."
 status: current
-status_label: "Current (v1.0r1)"
-version: "ALiF Standard v1.0r1"
-updated: "October 2026"
+status_label: "Stable"
+version: "ALiF Standard v2.0"
+updated: "December 2026"
 parent: {title: "The ALiF Standard", url: "/standard/"}
 related:
   - {title: "Components and sub-competencies", url: "/standard/components/"}

@@ -5,12 +5,12 @@ layer_label: "Layer 1 · The ALiF Standard · Normative"
 layer_key: l1
 summary: "What an organization, program or instrument must do to say that it conforms to ALiF, or is aligned with it."
 status: current
-status_label: "Current (v1.0r1)"
-version: "ALiF Standard v1.0r1"
+status_label: "Stable"
+version: "ALiF Standard v2.0"
 audience: "Adopting organizations, program designers, instrument developers, regulators"
-updated: "October 2026"
+updated: "December 2026"
 parent: {title: "The ALiF Standard", url: "/standard/"}
-v2_note: "ALiF 2.0 would add Data Literacy First, a Learning Conditions Statement for organizational implementations, limits on the evidence used in decisions about individuals, and a disclosure duty for self-assessment tools. It would also set an 18-month transition period."
+v2_note: "Version 2.0 adds requirements (f) through (i). Check which apply to your organization, program or instrument. Implementations based on v1.0r1 have 18 months to migrate."
 related:
   - {title: "Data Literacy First", url: "/standard/data-literacy-first/"}
   - {title: "Learning Conditions Statement", url: "/standard/learning-conditions-statement/"}
@@ -24,13 +24,13 @@ Every organization, program and instrument that uses ALiF states its relationshi
 
 ### Conforming implementation
 
-A conforming implementation must:
+All conforming implementations must meet five common requirements and the additional requirements below that apply to them.
 
-1. address all five components; none may be left out;
-2. recognize all three progression levels, even if it targets only one or two;
-3. map to all sixteen sub-competencies, weighting them as its roles require;
-4. use the role adaptation principles when creating or using role-specific descriptors;
-5. state the version of the Standard under which it claims conformance.
+1. Address all five components.
+2. Recognize all three progression levels, even when targeting only one or two.
+3. Map to all sixteen sub-competencies, weighting them as each role requires.
+4. Use the role adaptation principles when creating or using role-specific descriptors.
+5. State the version of the Standard under which the implementation claims conformance.
 
 ### Aligned implementation
 
@@ -45,14 +45,14 @@ Aligned status is an on-ramp, not a permanent category. An implementation that s
 
 ## When the Standard changes
 
-Implementations state the version they conform to. Minor versions are backward compatible and need no migration. When a new major version is released, implementations of the previous version remain recognized for a transition period, during which they plan and complete their migration.
+Minor versions are backward compatible and need no migration. Implementations of v1.0r1 remain recognized for 18 months after the release of v2.0. Adopters must prepare a migration plan within 6 months and complete it by the end of the [transition period]({{ '/standard/v2/' | relative_url }}#timeline).
 
-## Proposed for ALiF 2.0
+## Additional requirements in ALiF 2.0
 
 | Requirement | Applies to | In brief |
 |:---|:---|:---|
-| (f) Data Literacy First | Programs and organizational implementations | DAT.1 and DAT.2, at least at Foundation level, come before or within the same module as the first EVA or ETH activity |
-| (g) Learning Conditions Statement | Organizations implementing ALiF for their own staff, trainees or students | Document practice, supervision, learning time and voice, and report what was delivered; applies 12 months after release |
+| (f) [Data Literacy First]({{ '/standard/data-literacy-first/' | relative_url }}) | Programs and organizational implementations | DAT.1 and DAT.2, at least at Foundation level, come before or within the same module as the first EVA or ETH activity |
+| (g) [Learning Conditions Statement]({{ '/standard/learning-conditions-statement/' | relative_url }}) | Organizations implementing ALiF for their own staff, trainees or students | Document practice, supervision, learning time and voice, and report what was delivered. Claims made from month 12 require a Statement. Earlier claimants have until month 18. |
 | (h) Decisions about individuals | Organizational implementations | No self-assessment results, participation records beyond training completion, or AI-use data in hiring, progression, pay, discipline, privileges or placement decisions |
 | (i) Self-assessment tools | Self-report instruments | State that results are not validated for decisions about individuals |
 

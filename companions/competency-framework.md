@@ -8,9 +8,9 @@ status: active
 status_label: "Active (v2)"
 version: "v2, February 2026 · to be reissued as v2.0 for ALiF 2.0"
 audience: "Program designers, curriculum developers, assessment developers, institutional leaders"
-updated: "October 2026"
+updated: "December 2026"
 parent: {title: "The ALiF Standard", url: "/standard/"}
-v2_note: "The Competency Framework will be reissued as version 2.0 alongside ALiF 2.0. The structure stays the same (five components, sixteen sub-competencies, three levels); descriptors would be brought in line with the broadened sub-competency definitions."
+v2_note: "ALiF 2.0 retains five components, sixteen sub-competencies and three levels. The planned revision of the Competency Framework will update role descriptors to reflect the six broader definitions."
 related:
   - {title: "Components and sub-competencies", url: "/standard/components/"}
   - {title: "Progression levels", url: "/standard/levels/"}
@@ -40,7 +40,7 @@ For every role, the framework has one table per component (TEC, EVA, PRA, ETH, D
 
 The sub-competency codes stay the same across roles. What changes is the domain language, the scope of impact expected and the professional setting. A clinician and a researcher are both assessed on data analysis, for example, but the evidence of competence looks different in a clinic and in a laboratory.
 
-The framework closes with an assessment section. It describes four complementary approaches (self-assessment questionnaires, practical tasks, portfolios, and peer and expert review) and states that placement at a level should rest on convergent evidence from several sources, not on a single instrument score.
+The framework describes four complementary approaches to assessment, including self-assessment questionnaires, practical tasks, portfolios, and peer and expert review. The framework recommends drawing on evidence from several sources. Under ALiF 2.0, self-assessment can guide learning but must be excluded from placement decisions.
 
 ## How to use it
 

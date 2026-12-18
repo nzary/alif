@@ -7,7 +7,7 @@ summary: "The digital infrastructure behind ALiF programs and instruments: deliv
 status: active
 status_label: "Core infrastructure"
 audience: "AI literacy coordinators, program teams, assessors, researchers"
-updated: "October 2026"
+updated: "December 2026"
 v2_note: "Under ALiF 2.0, self-assessment results and AI-use data collected for AI literacy purposes cannot be used in decisions about individuals. Platform gating, reports and exports must respect this rule."
 related:
   - {title: "ALiF self-assessment questionnaire", url: "/instruments/alif-saq/"}
@@ -50,4 +50,4 @@ Organizations remain responsible for how they use platform reports. The [Institu
 
 ## Versioning and alignment
 
-Programs delivered on the platform follow the ALiF Program Versioning and Review Policy. The platform is updated as programs and instruments change, and must support the ALiF 2.0 requirements when they take effect.
+Programs delivered on the platform follow the ALiF Program Versioning and Review Policy. As programs and instruments change, the platform must support ALiF 2.0 requirements.

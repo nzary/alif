@@ -21,8 +21,8 @@ ${start?'<link rel="stylesheet" href="/assets/map.css"><script src="/assets/expl
 <button class="theme js" type="button" aria-label="Switch to dark mode" title="Switch theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.1A9.3 9.3 0 0 1 9.9 3a9.25 9.25 0 1 0 11.1 11.1Z"/></svg></button>
 <a class="author" href="https://nabilzary.com/">Nabil Zary <span>↗</span></a>
 </div></header><main id="main-content">${body}</main>
-<footer><div class="wrap"><div>${brand}<p>AI Literacy Framework · ALiF Standard v1.0r1</p></div>
-<nav aria-label="Explore further"><a href="/standard/">The Standard</a><a href="/standard/v2/">ALiF 2.0 proposal</a><a href="/#layers">Ecosystem map</a><a href="${saq}">Self-assessment ↗</a><a href="#top">Back to top ↑</a></nav></div></footer></body></html>`
+<footer><div class="wrap"><div>${brand}<p>AI Literacy Framework · ALiF Standard v2.0</p></div>
+<nav aria-label="Explore further"><a href="/standard/">The Standard</a><a href="/standard/v2/">What changed in 2.0</a><a href="/#layers">Ecosystem map</a><a href="${saq}">Self-assessment ↗</a><a href="#top">Back to top ↑</a></nav></div></footer></body></html>`
 }
 const roles=[
  ['Researcher','Which claims can I test?','Trace the construct to the studies behind it.',['Standard','standard'],['Concept paper','companions/concept-paper'],['Research pipeline','research']],
@@ -54,12 +54,12 @@ function rosette(comps){
 }
 export function home(comps,map){
  return `<section class="hero"><div class="wrap opening">
- <div><div class="eyebrow">AI Literacy Framework <span>·</span> v1.0r1</div>
+ <div><div class="eyebrow">AI Literacy Framework <span>·</span> v2.0</div>
  <h1>The ALiF<br>Standard</h1>
  <p>What does it mean to use AI well in health care and higher education? Explore five components of AI literacy, from first principles to professional practice.</p>
  <div class="actions"><a class="primary" href="/standard/">Read the Standard <span>→</span></a>${link('Explore by role','#entry-points')}</div>
  </div>${rosette(comps)}</div></section>
- <div class="release"><div class="wrap"><span><strong>Current edition</strong> v1.0r1 · February 2026</span><span>ALiF 2.0 is a proposal. ${link('See what changes','/standard/v2/')}</span></div></div>
+ <div class="release"><div class="wrap"><span><strong>Current edition</strong> v2.0 · Stable</span><span>Six broader definitions and four new requirements. ${link('See what changed','/standard/v2/')}</span></div></div>
  <section id="competencies" class="wrap explorer block"><div class="section-top"><div><div class="eyebrow">Five components · Sixteen sub-competencies</div><h2>What can someone do?</h2></div>${link('All level descriptors','/standard/components/')}</div>
  <p class="dek">Choose a component and a skill. Compare what it looks like at each level of practice.</p>
  <div class="selectors" aria-label="Choose a component">${comps.map(c=>`<a href="${c.path}" data-comp="${c.code}"><small>${c.code.toUpperCase()}</small>${c.title}</a>`).join('')}</div>

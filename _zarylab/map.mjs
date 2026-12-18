@@ -10,22 +10,22 @@ const categories = {
 };
 
 // Order within each group follows the reader’s task. The short notes disambiguate
-// proposed changes, research stages, and programs with very similar names.
+// edition changes, research stages, and programs with very similar names.
 const sections = [
   ['layer-1', 'The ALiF Standard', 'What should people know and be able to do?',
     'The Standard sets out five components and sixteen sub-competencies. Major revisions follow a three to five year cycle, with minor revisions each year.', [
     ['Published standard', [
-      ['standard', 'core', 'Current · v1.0r1'],
+      ['standard', 'core', 'Stable · v2.0'],
       ['standard/components', 'core', 'Five components · 16 sub-competencies'],
       ['standard/levels', 'core', 'Foundation · Intermediate · Advanced'],
       ['standard/conformance', 'core', 'Conforming and aligned implementations']
     ]],
     ['Five components', ['tec','eva','pra','eth','dat'].map(code => ['standard/components/' + code, 'core'])],
-    ['Proposed changes', [
-      ['standard/v2','planned','Draft · v2.0'],
-      ['standard/data-literacy-first','planned','DAT.1 and DAT.2 before or alongside evaluation and ethics'],
-      ['standard/learning-conditions-statement','planned','Practice, supervision, learning time and voice'],
-      ['consultation','planned','Consultation dates · 2 November 2026 to 1 January 2027']
+    ['What changed in 2.0', [
+      ['standard/v2','core','Stable · Six broader definitions and four new conformance requirements'],
+      ['standard/data-literacy-first','core','DAT.1 and DAT.2 before or alongside evaluation and ethics'],
+      ['standard/learning-conditions-statement','core','Practice, supervision, learning time and voice'],
+      ['consultation','companion','Consultation schedule · 2 November 2026 to 1 January 2027']
     ]],
     ['Implementation', [
       ['companions/implementation-pathway-model','active','v1.0'],
@@ -175,11 +175,11 @@ export function renderMap(pages) {
         <p>The <a href="/governance/endorsement-tiers/">endorsement tiers</a> describe who reviewed an instrument or program. The core team develops Core items, formally reviews Endorsed items and records self-declared alignment for Referenced items.</p>
       </details>
       <details id="changelog-body">
-        <summary>October 2026 changes${toggle}</summary>
+        <summary>Map history${toggle}</summary>
         <ul>
-          <li>Every map entry gained a detail page. The map now uses the Standard’s version.</li>
-          <li>The map distinguishes v1.0r1 from the 2.0 proposal. Data Literacy First and the Learning Conditions Statement are proposed changes.</li>
-          <li>The maturity assessment and infrastructure audit are drafts, as is the mandate design guide. PRIME remains a design plan. FAIM is in development for the proposed Standard.</li>
+          <li>ALiF Standard v2.0 replaces v1.0r1 as the stable edition. Data Literacy First and the Learning Conditions Statement are now core requirements.</li>
+          <li>In October 2026, every map entry gained a detail page and the map began using the Standard’s version.</li>
+          <li>The maturity assessment and infrastructure audit are drafts, as is the mandate design guide. PRIME remains a design plan. FAIM is in development for ALiF 2.0.</li>
           <li>The map removed named adoptions and past targets. The Adoption Register lists no conformance claims.</li>
           <li>The Versioning and Review Policy moved to v2.0 on 1 October 2026.</li>
         </ul>

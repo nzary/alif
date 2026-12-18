@@ -7,7 +7,7 @@ summary: "A planned document setting out how and when ALiF research and standard
 status: planned
 status_label: "Planned"
 audience: "Researchers, core team, adopters looking for citable sources"
-updated: "October 2026"
+updated: "December 2026"
 related:
   - {title: "Research pipeline", url: "/research/"}
   - {title: "Versioning and Review Policy", url: "/governance/versioning-policy/"}
@@ -28,7 +28,7 @@ The publication plan is intended to bring together, in one place, how ALiF work 
 
 ## Under consideration
 
-ALiF 2.0 planning documents propose a paper describing the [Learning Conditions Statement]({{ '/standard/learning-conditions-statement/' | relative_url }}) as a case of a standard revised in response to evidence on AI and expertise formation, to be submitted after the revised Standard is released.
+One paper under consideration would examine how evidence on AI and expertise formation informed the [Learning Conditions Statement]({{ '/standard/learning-conditions-statement/' | relative_url }}) in ALiF 2.0.
 
 ## Status
 

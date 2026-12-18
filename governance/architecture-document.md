@@ -8,8 +8,8 @@ status: current
 status_label: "Current (v1.2)"
 version: "v1.2, February 2026 · to be issued as v2.0"
 audience: "Core team, instrument and program developers, institutional and government adopters"
-updated: "October 2026"
-v2_note: "The Architecture Document will be issued as v2.0 with ALiF 2.0. The fourth dimension of organizational learning debt will be named 'governance and pipeline' throughout, and the document will reflect the research pipeline and the new conformance requirements."
+updated: "December 2026"
+v2_note: "The planned revision of the Architecture Document will use 'governance and pipeline' for the fourth dimension of organizational learning debt throughout. It will also reflect the research pipeline and ALiF 2.0 conformance requirements."
 related:
   - {title: "Endorsement tiers", url: "/governance/endorsement-tiers/"}
   - {title: "Instrument Registry Template", url: "/governance/instrument-registry-template/"}

@@ -1,6 +1,6 @@
 # The ALiF Standard at Zary Lab
 
-Production site at [alifstandard.zarylab.net](https://alifstandard.zarylab.net/). The source of the Standard is still the Markdown and YAML in the parent repository. The build reuses those documents, keeps the five component definitions and reads all 48 descriptors from their original tables. Update the source documents when revising content.
+ALiF Standard v2.0 is the stable edition. Production site at [alifstandard.zarylab.net](https://alifstandard.zarylab.net/). The source of the Standard is still the Markdown and YAML in the parent repository. The build reuses those documents, keeps the five component definitions and reads all 48 descriptors from their original tables. Update the source documents when revising content.
 
 ## Build and review
 
@@ -19,8 +19,11 @@ Check the home page, the role pathways, the map and [a shared skill](http://127.
 
 The Cloudflare Pages direct upload project is `alifstandard-zarylab`. Deploy only the contents of `dist/` at the root of the ZIP, including `_headers`. Verify title, styles, deep links, the sitemap and HTTPS on the custom domain after deployment. The repository uses an underscore directory to exclude build inputs from the legacy Jekyll site. The locally hosted Newsreader and Inter fonts are distributed under the accompanying OFL files.
 
-## Reversibility
+## Temporary redirects
 
-The GitHub Pages site at `ecosystem.alif.nexus` still uses its original CNAME and content. Its shared include redirects the browser in production to the equivalent path, including query and fragment. A fallback for visitors who disable scripts uses the page path only. The include also emits canonical links. Removing its redirect condition while retaining item metadata restores the previous pages. This is a browser redirect, so an HTTP-only client still sees the GitHub Pages response.
+Both former hostnames use HTTP 302 redirects to the same path on `https://alifstandard.zarylab.net`. Check the homepage and a nested link such as `/standard/components/dat/?level=3#main-content` after a change. Check both the HTTP Location header and the final address in a browser.
 
-Keep the temporary `alif.university` redirect separate in Cloudflare. Remove the old-domain redirects before retiring the new hostname. Test both old home pages and a nested competency link after every routing change.
+- `alif.university` uses a Cloudflare Single Redirect for the exact hostname. Disable that rule to restore the previous site.
+- `ecosystem.alif.nexus` uses the separate Cloudflare Pages project `alif-ecosystem-redirect`. Deploy **only** the contents of `redirect/` to this project. The wildcard in its `_redirects` file would cause a loop on the Standard site. DNS for this host is a CNAME at Porkbun. Keep the GitHub Pages custom domain in place for rollback.
+
+To move the ecosystem host back to GitHub Pages, first confirm that Pages still serves HTTPS for it. Restore the `ecosystem` CNAME to `nzary.github.io` (TTL 600) and wait for DNS caches to expire before detaching the Cloudflare hostname. The GitHub Pages include still forwards visitors in their browser. To display the legacy site instead, remove the redirect condition in `_includes/zarylab-redirect.html` while retaining item metadata. Remove both redirects before retiring the destination.

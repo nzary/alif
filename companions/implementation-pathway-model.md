@@ -8,8 +8,8 @@ status: active
 status_label: "Active (v1.0)"
 version: "v1.0 · v2.0 in development"
 audience: "AI literacy coordinators, training managers, program leads"
-updated: "October 2026"
-v2_note: "Version 2.0 will add Learning Conditions Safeguards, the template for the Learning Conditions Statement, a checklist for testing plans against different futures of work, and sequencing aligned with Data Literacy First."
+updated: "December 2026"
+v2_note: "The next edition of the model will add Learning Conditions Safeguards, a Learning Conditions Statement template, a checklist for testing plans against different futures of work, and sequencing that follows Data Literacy First."
 related:
   - {title: "Institutional Adoption Guide", url: "/companions/institutional-adoption-guide/"}
   - {title: "Conformance requirements", url: "/standard/conformance/"}

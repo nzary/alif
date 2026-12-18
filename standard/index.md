@@ -3,15 +3,15 @@ layout: item
 title: "The ALiF Standard"
 layer_label: "Layer 1 · The ALiF Standard"
 layer_key: l1
-summary: "The canonical definition of AI literacy for people who work and learn in health care and higher education."
+summary: "ALiF Standard v2.0 is the stable edition of the AI Literacy Framework for health care and higher education."
 status: current
-status_label: "Current (v1.0r1)"
-version: "v1.0r1, February 2026 · v2.0 in development"
+status_label: "Stable"
+version: "ALiF Standard v2.0"
 audience: "Everyone who adopts, teaches, assesses or regulates AI literacy"
-updated: "October 2026"
+updated: "December 2026"
 v2_note: "ALiF 2.0 keeps the same five components, sixteen sub-competencies and three levels. It broadens six sub-competency definitions and adds conformance requirements, including Data Literacy First and a Learning Conditions Statement."
 related:
-  - {title: "ALiF Standard v2.0 (proposed)", url: "/standard/v2/"}
+  - {title: "ALiF Standard v2.0", url: "/standard/v2/"}
   - {title: "Components and sub-competencies", url: "/standard/components/"}
   - {title: "Progression levels", url: "/standard/levels/"}
   - {title: "Conformance requirements", url: "/standard/conformance/"}

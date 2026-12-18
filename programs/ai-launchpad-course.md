@@ -8,8 +8,8 @@ status: active
 status_label: "Core program (syllabus v2.0)"
 version: "Syllabus v2.0, February 2026"
 audience: "All staff, faculty and students; no prerequisites"
-updated: "October 2026"
-v2_note: "The course will state its alignment with ALiF 2.0 and keep its own version number. Its orientation self-reflection already carries the kind of disclosure ALiF 2.0 proposes for self-report tools: results show confidence, not competency, and are not validated for decisions about individuals."
+updated: "December 2026"
+v2_note: "The orientation already includes the disclosure that ALiF 2.0 requires for self-report tools. Its self-reflection measures confidence, and the results are not validated for decisions about individuals."
 related:
   - {title: "AI Launchpad (20 to 25 hour foundation program)", url: "/programs/ai-launchpad/"}
   - {title: "FAIM, Foundation of AI Mastery", url: "/programs/faim/"}

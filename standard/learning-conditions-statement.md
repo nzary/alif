@@ -1,14 +1,14 @@
 ---
 layout: item
 title: "Learning Conditions Statement"
-layer_label: "Layer 1 · The ALiF Standard · Proposed requirement"
+layer_label: "Layer 1 · The ALiF Standard · Normative"
 layer_key: l1
-summary: "A proposed ALiF 2.0 conformance requirement: organizations show how people get practice, supervision, learning time and a say when AI changes their work."
-status: proposed
-status_label: "Proposed for v2.0"
-version: "ALiF Standard v2.0 draft, requirement (g)"
+summary: "Organizations must show how people get practice, supervision, learning time and a say when AI changes their work."
+status: current
+status_label: "Stable"
+version: "ALiF Standard v2.0, requirement (g)"
 audience: "Organizations that implement ALiF for their own staff, trainees or students"
-updated: "October 2026"
+updated: "December 2026"
 parent: {title: "The ALiF Standard", url: "/standard/"}
 related:
   - {title: "Conformance requirements", url: "/standard/conformance/"}
@@ -23,9 +23,9 @@ When AI takes over the tasks through which people learn, expertise can fail to d
 
 ## What the Statement covers
 
-An organization that implements ALiF for its own people and claims conformance would publish a Statement to the people in scope, with a named owner, a date and a version. It would set out:
+An organization that implements ALiF for its own people and claims conformance must publish a Statement for the people it covers. The Statement must name its owner, give a date and version, and address five areas.
 
-1. **Learning tasks.** Which tasks in each role are learning opportunities and are, or may be, affected by AI, identified with the people responsible for education and supervision; and any roles whose tasks are proposed to be largely automated, with the development pathway offered to the people in them.
+1. **Learning tasks.** Identify, with educators and supervisors, which tasks in each role offer opportunities to learn and how AI might affect them. If the organization plans to automate most tasks in a role, describe the development pathway for people in that role.
 2. **Practice and supervision.** How protected practice, supervision and feedback are provided for trainees, new staff and staff without formal training structures; how trainees' AI use grows with their level of supervision; the time and preparation supervisors get; and how staff in safety-critical roles keep their skills without AI.
 3. **Learning time.** The time available, within working or study hours, for AI literacy development and protected practice.
 4. **Voice.** A standing mechanism, which may be an existing body, with representation of trainees, staff (including administrative staff) and supervisors, that is consulted before AI changes their work, where concerns can be raised without detriment and responses are recorded.
@@ -43,4 +43,4 @@ It does not set minimum levels of provision. It asks organizations to state what
 
 ## Timing
 
-The requirement is proposed for ALiF 2.0. It would apply to conformance claims made 12 months or more after release. Organizations that claim conformance earlier would need a Statement by the end of the 18-month transition period. A template will be published with the [Implementation Pathway Model]({{ '/companions/implementation-pathway-model/' | relative_url }}) v2.0.
+Organizations making a conformance claim 12 months or more after the release of ALiF 2.0 must have a Statement in place when they make the claim. Organizations that claim conformance earlier must have a Statement by the end of the 18-month transition period. A template is planned for version 2.0 of the [Implementation Pathway Model]({{ '/companions/implementation-pathway-model/' | relative_url }}).

@@ -1,5 +1,6 @@
 .rd{color:var(--ink);overflow-wrap:anywhere}
-.rd :is(h2,h3,.subcomp){scroll-margin-top:7rem}
+.rd :is(h2,h3,.subcomp,.rd-anchor){scroll-margin-top:7rem}
+.rd-anchor{display:block}
 .rd a{text-decoration-thickness:1px;text-underline-offset:.22em}
 .rd a:hover{text-decoration:underline;color:var(--accent)}
 .rd a:focus-visible,.rd .table-wrap:focus-visible{outline:2px solid var(--accent);outline-offset:4px}

@@ -11,7 +11,7 @@ audience: "Adopters, instrument and program developers, regulators"
 updated: "October 2026"
 related:
   - {title: "The ALiF Standard", url: "/standard/"}
-  - {title: "ALiF Standard v2.0 (proposed)", url: "/standard/v2/"}
+  - {title: "ALiF Standard v2.0", url: "/standard/v2/"}
   - {title: "Conformance requirements", url: "/standard/conformance/"}
 ---
 

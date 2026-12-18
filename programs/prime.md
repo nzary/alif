@@ -8,12 +8,12 @@ status: development
 status_label: "Design plan (February 2026)"
 version: "v0 overview; design plan targets v2.0"
 audience: "Experienced professionals who have completed a role pathway"
-updated: "October 2026"
-v2_note: "The design plan used self-assessment scores as part of entry. Under the proposed ALiF 2.0 rule on decisions about individuals, entry will need to rest on demonstrated evidence instead. Planned updates also add supervisor guidance and learning-conditions content."
+updated: "December 2026"
+v2_note: "The PRIME design needs to use demonstrated performance for entry. ALiF 2.0 excludes self-assessment scores from admission decisions."
 related:
   - {title: "FAIM, Foundation of AI Mastery", url: "/programs/faim/"}
   - {title: "SAIL Leadership Track", url: "/programs/sail/"}
-  - {title: "ALiF Standard v2.0 (proposed)", url: "/standard/v2/"}
+  - {title: "ALiF Standard v2.0", url: "/standard/v2/"}
   - {title: "Progression levels", url: "/standard/levels/"}
 ---
 
@@ -47,7 +47,7 @@ The plan links completion to roles in the ecosystem, for example contributing to
 
 ## Open design questions
 
-The design plan set entry thresholds partly on self-assessment scores. ALiF 2.0 proposes that self-assessment results are not used in decisions about individuals, so this part of the design will be revised. The ALiF 2.0 work plan also adds supervisor guidance and learning-conditions content for L3 participants, many of whom supervise others.
+The design plan set entry thresholds partly on self-assessment scores. ALiF 2.0 prohibits using these results in decisions about individuals, so the entry criteria need revision. Planned updates also include guidance on supervision and learning conditions for L3 participants, many of whom supervise others.
 
 ## Versioning and alignment
 

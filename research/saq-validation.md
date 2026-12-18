@@ -7,9 +7,9 @@ summary: "The two-phase program for testing whether the ALiF self-assessment que
 status: active
 status_label: "Phase 1 active · Phase 2 planned"
 audience: "Researchers, program coordinators, adopters relying on SAQ results"
-updated: "October 2026"
+updated: "December 2026"
 parent: {title: "Research pipeline", url: "/research/"}
-v2_note: "Under ALiF 2.0, questionnaire items would be re-rated by independent experts against the revised sub-competency definitions before release, and self-assessment results could not be used in decisions about individuals."
+v2_note: "ALiF 2.0 requires independent experts to reassess questionnaire items against the revised sub-competency definitions before those items can be scored under the new version. The Standard prohibits using self-assessment results in decisions about individuals."
 related:
   - {title: "ALiF self-assessment questionnaire", url: "/instruments/alif-saq/"}
   - {title: "SAQ administrator guide", url: "/instruments/saq-administrator-guide/"}

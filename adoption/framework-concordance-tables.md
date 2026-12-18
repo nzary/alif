@@ -7,13 +7,13 @@ summary: "Planned tables that map ALiF components and sub-competencies to accred
 status: planned
 status_label: "Planned"
 audience: "Accreditation leads, quality assurance teams, regulators, adopters"
-updated: "October 2026"
-v2_note: "A UAE concordance note is planned for the ALiF 2.0 release, mapping the proposed conformance requirements to the policies and guidance that UAE adopters answer to."
+updated: "December 2026"
+v2_note: "A planned UAE concordance note will map ALiF 2.0 conformance requirements to the policies and guidance that apply to UAE adopters."
 related:
   - {title: "Government Adoption Playbook", url: "/adoption/government-adoption-playbook/"}
   - {title: "Architecture Document", url: "/governance/architecture-document/"}
   - {title: "The five components", url: "/standard/components/"}
-  - {title: "ALiF Standard v2.0 (proposed)", url: "/standard/v2/"}
+  - {title: "ALiF Standard v2.0", url: "/standard/v2/"}
 ---
 
 ## Why concordance matters
@@ -33,7 +33,7 @@ The Roadmap also plans to validate the tables against the partner frameworks as 
 
 ## UAE concordance note
 
-The first output is planned for the ALiF 2.0 release: a note mapping ALiF 2.0 to the UAE policies and guidance that current adopters work under. It will show how the proposed ALiF 2.0 requirements, including the [Learning Conditions Statement]({{ '/standard/learning-conditions-statement/' | relative_url }}), relate to those texts. Only verified, current texts will be cited, and the note will be kept up to date in each review cycle.
+The first planned note will show how ALiF 2.0 requirements, including the [Learning Conditions Statement]({{ '/standard/learning-conditions-statement/' | relative_url }}), relate to the policies and guidance that UAE adopters work under. The note will cite only verified, current texts and will be updated in each review cycle.
 
 ## Until the tables are published
 

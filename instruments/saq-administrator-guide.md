@@ -8,9 +8,9 @@ status: active
 status_label: "Active (v2)"
 version: "v2 (February 2026)"
 audience: "Program coordinators, learning designers and facilitators"
-updated: "October 2026"
+updated: "December 2026"
 parent: {title: "ALiF Self-Assessment Questionnaire (ALiF-SAQ)", url: "/instruments/alif-saq/"}
-v2_note: "The guide would state that ALiF-SAQ results are not validated for decisions about individuals, such as appointment, progression or performance review. It would also report the results of the expert re-rating of items against the revised definitions, and flag any item whose content is confirmed for the v1.0r1 definitions only."
+v2_note: "The guide must state that ALiF-SAQ results are not validated for decisions about individuals. Items confirmed only against v1.0r1 definitions cannot be scored under ALiF 2.0."
 related:
   - {title: "ALiF-SAQ Respondent Form", url: "/instruments/saq-respondent-form/"}
   - {title: "ALiF Nexus Platform", url: "/programs/alif-nexus-platform/"}
@@ -47,6 +47,6 @@ When a profile does not match the coordinator's judgment, it is treated as the s
 - The SAQ measures perceived competence, not performance. Novices tend to overestimate and experts sometimes underestimate.
 - Some sub-competencies rest on one or two items. These scores are indicative only and should carry less weight.
 - The instrument was developed and piloted in health care and higher education in one country. Use elsewhere calls for caution and documentation of context.
-- It is designed for diagnosis and learning, not for credentialing, and it should not be the sole basis for decisions about deployment readiness or supervision.
+- Use the SAQ for learning and diagnosis. ALiF 2.0 prohibits using these results to determine credentials, deployment readiness or supervision for individuals.
 
 The guide is provided to coordinators by the ALiF core team.

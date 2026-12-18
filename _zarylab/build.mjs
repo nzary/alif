@@ -23,15 +23,7 @@ function collect(dir){
   const [,meta,raw]=data.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/)
   const doc=parse(meta)
   doc.path='/'+p.replace(/(?:\/index)?\.md$/,'')+'/'
-  let body=raw.replace(/\{\{\s*['"]([^'"]+)['"]\s*\|\s*relative_url\s*\}\}/g,'$1')
-  if(doc.path==='/consultation/'){
-   doc.summary='The proposed revision concerns both individual AI literacy and the conditions people need to learn.'
-   doc.status_label='Consultation schedule'
-   doc.version='2 November 2026 to 1 January 2027'
-   body=body.replace(/## Is it safe[\s\S]+?(?=## What happens next)/,'## Consultation materials\n\nThe published timetable lists 2 November 2026 to 1 January 2027. This edition describes the proposal. It does not collect responses or provide a submission form.\n\n').replace('will be published with','are planned for publication with').replace('will then be open','would then be open')
-  }
-  body=body.replace('and open for comment in the','and described in the')
-  if(doc.path==='/standard/v2/')doc.summary='A proposed revision of the AI Literacy Framework. The current standard remains v1.0r1.'
+  const body=raw.replace(/\{\{\s*['"]([^'"]+)['"]\s*\|\s*relative_url\s*\}\}/g,'$1')
   const $=load(md.render(body),{},false)
   $('h2,h3').each((i,h)=>{if(!$(h).attr('id'))$(h).attr('id',$(h).text().trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')||'section-'+i)})
   $('table').each((i,t)=>{
@@ -59,7 +51,7 @@ const put=(f,v)=>{const p=join(out,f);mkdirSync(dirname(p),{recursive:true});wri
 cpSync('assets',join(out,'assets'),{recursive:true})
 for(const file of ['theme.js','style.css','reader.css','explore.js','map.css','map.js'])cpSync(file,join(out,'assets',file))
 for(const p of pages)put(p.path+'index.html',layout(p,detail(p),root))
-const main={title:'The ALiF Standard',path:'/',summary:'Explore the AI Literacy Framework for health care and higher education. Compare 16 sub-competencies at three levels and find guidance for adopting the Standard.'}
+const main={title:'The ALiF Standard',path:'/',summary:'Explore ALiF Standard v2.0, the stable edition of the AI Literacy Framework for health care and higher education. Compare 16 sub-competencies at three levels.'}
 put('index.html',layout(main,home(comps,renderMap(pages)),root))
 put('404.html',layout({path:'/404.html',title:'Page not found',summary:'Return to the ALiF Standard.'},'<section class="wrap miss"><h1>Page not found</h1><a class="line-link" href="/#layers">Browse the ecosystem map →</a></section>',root))
 put('robots.txt','User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n')

@@ -7,8 +7,8 @@ summary: "The core team's record of formal ALiF adoptions and conformance claims
 status: active
 status_label: "Maintained; no conformance claims registered"
 audience: "Adopters, regulators, researchers, anyone checking an ALiF claim"
-updated: "October 2026"
-v2_note: "From ALiF 2.0, each entry for an organizational implementation will also record the date of its current Learning Conditions Statement."
+updated: "December 2026"
+v2_note: "For organizational implementations of ALiF 2.0, the register records the date of the current Learning Conditions Statement."
 related:
   - {title: "Adoption Charter Template", url: "/adoption/adoption-charter-template/"}
   - {title: "Conformance requirements", url: "/standard/conformance/"}
@@ -43,4 +43,4 @@ No conformance claim has been registered. Organizations that adopt ALiF record t
 
 ## Transition to ALiF 2.0
 
-Entries record the Standard version they refer to, so claims made against version 1 remain readable after ALiF 2.0 is released. The proposed transition period and the timing of the new requirements are described on the [conformance]({{ '/standard/conformance/' | relative_url }}) and [ALiF 2.0]({{ '/standard/v2/' | relative_url }}) pages.
+Each entry identifies the edition of the Standard used for the claim. Organizations moving from version 1 have six months to prepare a migration plan and 18 months to complete the transition. See the [conformance requirements]({{ '/standard/conformance/' | relative_url }}) and [changes in ALiF 2.0]({{ '/standard/v2/' | relative_url }}).

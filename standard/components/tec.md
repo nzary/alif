@@ -5,9 +5,9 @@ layer_label: "Layer 1 · The ALiF Standard · Component"
 layer_key: l1
 summary: "Knowledge and skills required to understand AI systems and their capabilities."
 status: current
-status_label: "Current (v1.0r1)"
-version: "ALiF Standard v1.0r1"
-updated: "October 2026"
+status_label: "Stable"
+version: "ALiF Standard v2.0"
+updated: "December 2026"
 parent: {title: "Components", url: "/standard/components/"}
 related:
   - {title: "Critical Evaluation (EVA)", url: "/standard/components/eva/"}
@@ -34,4 +34,4 @@ related:
 <h3>TEC.3 Process Knowledge</h3><p>The ability to integrate AI tools into professional workflows and document that integration systematically. This sub-competency encompasses designing AI-enhanced processes, following established protocols for AI use, maintaining records of AI-assisted work, and understanding best practices for human-AI collaboration. It bridges individual tool use (TEC.2) and organizational implementation (PRA.1).</p>
 <div class="table-wrap"><table><caption class="sr-only">Level descriptors for TEC.3</caption><thead><tr><th scope="col">Foundation (L1)</th><th scope="col">Intermediate (L2)</th><th scope="col">Advanced (L3)</th></tr></thead><tbody><tr><td>Documents AI use in professional work. Follows established procedures for AI integration. Implements basic AI-enhanced workflows. Maintains records of AI-assisted activities.</td><td>Designs efficient AI-enhanced workflows for specific contexts. Adapts AI processes across different task types. Creates integration protocols. Measures and documents efficiency improvements.</td><td>Develops replicable AI-enhanced methodologies that others adopt. Creates frameworks for AI-human collaboration that balance automation with professional judgment. Leads process improvement initiatives across teams or departments.</td></tr></tbody></table></div>
 </section>
-<p class="note">Definitions and level descriptors are quoted from ALiF Standard v1.0r1. The level descriptors are informative; role-specific descriptors are in the Competency Framework.</p>
+<p class="note">The level descriptors are retained from ALiF Standard v1.0r1 as illustrative guidance. The Competency Framework gives role-specific descriptors.</p>

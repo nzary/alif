@@ -8,7 +8,7 @@ status: active
 status_label: "Active (v1)"
 version: "v1"
 audience: "Leaders and senior staff who shape how AI is adopted"
-updated: "October 2026"
+updated: "December 2026"
 v2_note: "Planned updates add supervisor guidance and learning-conditions content, since SAIL participants are often the people who decide how work and supervision change when AI arrives. SAIL will state its alignment with ALiF 2.0."
 related:
   - {title: "FAIM, Foundation of AI Mastery", url: "/programs/faim/"}
@@ -33,7 +33,7 @@ ALiF documents describe it as project-based, taking about 40 to 50 hours, and co
 
 SAIL follows the role pathways. The Implementation Pathway Model lists entry at L2 or above on the core profile together with a leadership role. The draft FAIM Clinician pathway describes a FAIM certificate in any track as the qualification for entry. SAIL completion is in turn a proposed prerequisite for the cross-role AI Governance track in [PRIME]({{ '/programs/prime/' | relative_url }}).
 
-Under the proposed ALiF 2.0 rule on decisions about individuals, self-assessment results should not decide entry, so entry is expected to rest on demonstrated evidence such as a completed pathway certificate.
+Under ALiF 2.0, admissions decisions must exclude self-assessment results. A certificate from a completed pathway could provide evidence of demonstrated performance.
 
 ## Changes planned with ALiF 2.0
 

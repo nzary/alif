@@ -1,14 +1,14 @@
 ---
 layout: item
 title: "Data Literacy First"
-layer_label: "Layer 1 · The ALiF Standard · Proposed requirement"
+layer_label: "Layer 1 · The ALiF Standard · Normative"
 layer_key: l1
-summary: "A proposed ALiF 2.0 conformance requirement: data understanding and data management come before, or alongside, critical evaluation and ethics."
-status: proposed
-status_label: "Proposed for v2.0"
-version: "ALiF Standard v2.0 draft, requirement (f)"
+summary: "Programs must teach data understanding and management before or alongside the first activity in critical evaluation or ethics."
+status: current
+status_label: "Stable"
+version: "ALiF Standard v2.0, requirement (f)"
 audience: "Program designers and organizations implementing ALiF"
-updated: "October 2026"
+updated: "December 2026"
 parent: {title: "The ALiF Standard", url: "/standard/"}
 related:
   - {title: "Data Literacy (DAT)", url: "/standard/components/dat/"}
@@ -18,13 +18,13 @@ related:
   - {title: "Implementation Pathway Model", url: "/companions/implementation-pathway-model/"}
 ---
 
-## The proposed requirement
+## The requirement
 
-Programs and organizations that claim conformance would address DAT.1 (Data Understanding) and DAT.2 (Data Collection and Management), at least at Foundation level, before or within the same module or course unit as the first learning activity on any Critical Evaluation (EVA) or Ethical Considerations (ETH) sub-competency. A program map showing this order is the evidence.
+Programs and organizations that claim conformance must address DAT.1 (Data Understanding) and DAT.2 (Data Collection and Management), at least at Foundation level, before or within the same module or course unit as the first learning activity on any Critical Evaluation (EVA) or Ethical Considerations (ETH) sub-competency. A program map showing this order is the evidence.
 
 ## Why
 
-The components of ALiF depend on each other, but not equally. Evaluating AI outputs without understanding the data behind them is checking without understanding. Governing AI ethically without that understanding is largely procedural. The current Standard describes data literacy as a foundation for the other components but leaves the order of teaching open. ALiF 2.0 would make this one dependency a requirement, while keeping the rest of the flexibility.
+The components of ALiF depend on each other, but not equally. Evaluating AI outputs without understanding the data behind them is checking without understanding. Governing AI ethically without that understanding is largely procedural. Version 1.0r1 left the teaching order open. Version 2.0 specifies when programs must introduce these two data skills.
 
 ## What it does not do
 
@@ -32,4 +32,4 @@ It does not require all of data literacy to be completed first. DAT.3 (Data Anal
 
 ## Status
 
-This requirement is proposed for ALiF 2.0 and open for comment in the [public consultation]({{ '/consultation/' | relative_url }}). Validation research will test whether the dependency holds as strongly as the requirement assumes.
+Data Literacy First is requirement (f) of the [ALiF 2.0 conformance requirements]({{ '/standard/conformance/' | relative_url }}). How strongly evaluation and ethics depend on these data skills remains a question for validation research.

@@ -8,8 +8,8 @@ status: active
 status_label: "Active · Phase 1 validation"
 version: "v2 (designated v2.0 in the ALiF 2.0 release; items unchanged)"
 audience: "Program coordinators and learners"
-updated: "October 2026"
-v2_note: "Under ALiF 2.0, self-assessment results could not be used in decisions about individuals, and the questionnaire's documentation would say so. Its items would be re-rated by independent experts against the revised definitions before release."
+updated: "December 2026"
+v2_note: "ALiF-SAQ results are not validated for decisions about individuals. ALiF 2.0 requires the questionnaire to disclose this limit and prohibits using the results for such decisions. Independent experts must review items against the revised definitions before they can be scored under ALiF 2.0."
 related:
   - {title: "Components and sub-competencies", url: "/standard/components/"}
   - {title: "Implementation Pathway Model", url: "/companions/implementation-pathway-model/"}

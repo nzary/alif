@@ -8,7 +8,7 @@ status: active
 status_label: "Active (in Adoption Guide v1.0)"
 version: "Institutional Adoption Guide v1.0 · v2.0 in development"
 audience: "Senior leaders, AI literacy coordinators, governance boards"
-updated: "October 2026"
+updated: "December 2026"
 parent: {title: "Institutional Adoption Guide", url: "/companions/institutional-adoption-guide/"}
 v2_note: "Version 2.0 of the charter will add the Learning Conditions Statement and the decision rights on how assessment results may and may not be used."
 related:
@@ -42,10 +42,10 @@ The charter is produced at the end of the first phase of the [Implementation Pat
 
 ## Additions in version 2.0
 
-Version 2.0 of the Adoption Guide, planned with ALiF 2.0, will add two elements:
+The next edition of the Adoption Guide will add two elements to reflect ALiF 2.0.
 
 - **Learning Conditions Statement.** A clause committing the organization to publish and maintain a [Learning Conditions Statement]({{ '/standard/learning-conditions-statement/' | relative_url }}) for the people in scope: learning tasks affected by AI, practice and supervision, learning time, voice, and the commitments behind any decisions that use ALiF levels.
-- **Decision rights on the use of results.** Named owners for how assessment results may and may not be used. Under the proposed ALiF 2.0 rule, self-assessment results, participation records beyond completion and AI-use data are not used in decisions about individuals such as hiring, progression, pay, discipline, privileges or placement.
+- **Decision rights on the use of results.** Name the people responsible for how assessment results are used. Under ALiF 2.0, organizations must exclude self-assessment results, participation records beyond training completion and AI-use data from decisions about hiring, progression, pay, discipline, privileges or placement.
 
 ## What the charter is not
 

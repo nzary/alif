@@ -8,8 +8,8 @@ status: referenced
 status_label: "ALiF Referenced · Deployed (v2.0)"
 version: "v2.0"
 audience: "Program coordinators working with health professionals"
-updated: "October 2026"
-v2_note: "ALiF 2.0 proposes a disclosure duty for self-report instruments and would not allow self-assessment results to be used in decisions about individuals. Instruments keep their own version numbers and state their alignment with ALiF 2.0."
+updated: "December 2026"
+v2_note: "Under ALiF 2.0, self-report instruments must state that their results are not validated for decisions about individuals. Organizations cannot use these results to decide who may enter a program."
 related:
   - {title: "ALiF self-assessment questionnaire", url: "/instruments/alif-saq/"}
   - {title: "HE Readiness Assessment", url: "/instruments/he-readiness-assessment/"}
