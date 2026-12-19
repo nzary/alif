@@ -52,4 +52,4 @@ The OLD-MA shows how much debt exists. The companion [OLD Infrastructure and Cul
 
 ## Status
 
-Version 1.0 is a draft for development, based on the Organizational Learning Debt concept paper, which is under peer review. The workshop structure is considered stable; the descriptors may be refined if the dimensional structure changes. Organizational consent or governance approval is needed before use. Rating descriptors and worksheets are not published on this site.
+Version 1.0 is a draft for development, based on the Organizational Learning Debt concept paper, which is in preparation (not submitted). The workshop structure is considered stable; the descriptors may be refined if the dimensional structure changes. Organizational consent or governance approval is needed before use. Rating descriptors and worksheets are not published on this site.

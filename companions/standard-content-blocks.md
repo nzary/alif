@@ -46,4 +46,4 @@ The blocks are drafting material. The assembled [Standard]({{ '/standard/' | rel
 
 **Refinement clause.** Block 10 explains how validation evidence can change the Standard. Clarifying the boundary between two sub-competencies is a minor version change. Splitting, merging, adding or removing a sub-competency is a major version change, handled under the [Versioning and Review Policy]({{ '/governance/versioning-policy/' | relative_url }}).
 
-**Organizational learning debt.** Block 7 notes that the four dimensions it describes reflect a concept paper then under peer review and may change if review alters the dimensional structure.
+**Organizational learning debt.** Block 7 notes that the four dimensions it describes reflect a concept paper that is in preparation (not submitted) and may change if the dimensional structure changes.
